@@ -4,7 +4,7 @@
 
 # Linemark
 
-**A RAG app for the phone. Ask your documents in Arabic or English, and see the exact line the answer comes from.**
+**A RAG app for the phone. Ask your documents, and see the exact line the answer comes from.**
 
 [**Install on Android**](https://github.com/Jassim-Albreekan/linemark/releases/latest) &nbsp;|&nbsp; [How the RAG works](#how-the-rag-works) &nbsp;|&nbsp; [Results](#results) &nbsp;|&nbsp; [Run it yourself](docs/SETUP.md)
 
@@ -16,6 +16,10 @@
 
 RAG means retrieval-augmented generation: the app first **finds** the right passages in your documents, then an AI **answers only from them**. Here both steps can
 run on the phone itself, free and without internet.
+
+**Languages:** the app's interface is in Arabic and English. The AI is not limited to these two: Gemma 4 supports
+[35+ languages](https://huggingface.co/google/gemma-4-E2B-it), and the search model was trained on
+[100+](https://huggingface.co/google/embeddinggemma-300m).
 
 ## The problem
 
@@ -30,7 +34,7 @@ the answer, the app says so.
 <table>
 <tr>
 <td width="33%" align="center"><img src="docs/media/page.gif" width="240" alt="The real page of a PDF with the line marked"><br><b>Proof on the real page</b><br>The number of a source flies to its line. You see the page as it was printed.</td>
-<td width="33%" align="center"><img src="docs/media/arabic.gif" width="240" alt="The app turns to Arabic and an Arabic question is answered"><br><b>Arabic and English</b><br>Ask in one language about a document in the other. The whole app turns to right-to-left.</td>
+<td width="33%" align="center"><img src="docs/media/arabic.gif" width="240" alt="The app turns to Arabic and an Arabic question is answered"><br><b>Interface in Arabic and English</b><br>The whole app turns to right-to-left. Ask in one language about a document in another.</td>
 <td width="33%" align="center"><img src="docs/media/scan.gif" width="240" alt="A scan of paper is read, and a word to check is marked"><br><b>Paper becomes text</b><br>The phone reads scans by itself, and marks words that a person should check.</td>
 </tr>
 <tr>
@@ -171,6 +175,9 @@ build, chose the name, the design and the models, set the limits for money and d
 
 - The iPhone version is built and tested on a simulator, never on a real iPhone. There is no iPhone download.
 - One phone was measured. A phone with 6 GB of memory was not tried.
+- Only Arabic and English were tested. For now, the AI on the phone answers a question in another language with Latin letters, such as
+  French, in English.
+- Paper can be read in Arabic and English only.
 - Arabic-Indic digits (٣٠) on paper cannot be read yet. The app marks them for checking.
 - The marks on a scan are a help, not a promise. In one test, a smudged name was read wrong and not marked.
 - "Delete my account" was tested with a local Firebase, not yet with an account on the demo server.
