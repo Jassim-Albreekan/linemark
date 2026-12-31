@@ -52,6 +52,42 @@ String languageOf(String text) {
   return arabic > latin ? 'ar' : 'en';
 }
 
+final _otherArabic = RegExp(r'[\u066e-\u06d3\u06fa-\u06ff\u0750-\u077f]'); // of Persian, Urdu and others
+final _words = RegExp(r"[\p{L}']+", unicode: true);
+
+/// Small English words. Without "to", "for", "i" and "we", which are words in many other languages too.
+final _english = {
+  ...'what how when where which who why the does did are is can should my and with many much long this that you'
+      .split(' '),
+};
+
+/// `Arabic` or `English`. Null when it could be another language: French has the same letters as English, and Persian
+/// nearly those of Arabic. A question can hold a name in the other language, so its first letter counts.
+String? sureLanguage(String text) {
+  if (_startsArabic(text)) {
+    final arabic = languageOf(text) == 'ar' || _arabicStart.hasMatch(text);
+    return arabic && !_otherArabic.hasMatch(text) ? 'Arabic' : null;
+  }
+  final words = [for (final m in _words.allMatches(text.toLowerCase())) m[0]!];
+  final english = words.where(_english.contains).length;
+  return english > 1 && english * 3 >= words.length ? 'English' : null;
+}
+
+/// An Arabic question can be about a long English title.
+final _arabicStart = RegExp(r'^\P{L}*(?:ما|ماذا|هل|كم|كيف|متى|أين|لماذا|اشرح|لخص) ', unicode: true);
+
+bool _startsArabic(String text) => _arabic.hasMatch(_letter.firstMatch(text)?[0] ?? '');
+
+final _arabicWords = RegExp(r'\p{Script=Arabic}+', unicode: true);
+final _smallLatinWord = RegExp(r'(?<!\p{L})[a-z]{2,}', unicode: true);
+
+/// The part of a [question] that shows its language: without the Arabic name of a document in a French question.
+String languageSample(String question) {
+  if (_startsArabic(question) && languageOf(question) == 'ar') return question;
+  final rest = squeeze(question.replaceAll(_arabicWords, ''));
+  return _smallLatinWord.hasMatch(rest) ? rest : question;
+}
+
 /// A file name or the title of a web page: from a stranger, so without anything that is not visible.
 String cleanName(String name) {
   final clean = squeeze(displayText(name));

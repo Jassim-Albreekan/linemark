@@ -4,6 +4,7 @@ import 'dart:io';
 import 'dart:math';
 import 'dart:typed_data';
 
+import 'package:linemark/Providers/api_exception.dart';
 import 'package:linemark/Providers/assistant.dart';
 import 'package:linemark/Providers/chat_controller.dart';
 import 'package:linemark/Providers/chat_repository.dart';
@@ -57,6 +58,9 @@ class FakePhoneAi extends PhoneAi {
 
   /// The reply when the documents have nothing.
   String smallTalk = notCoveredMark;
+
+  /// What it says when it is asked for the language of a question. Null for an error.
+  String? language = 'French';
   Object? failWith; // an Exception or an Error
 
   /// Set to hold an answer open after its first word.
@@ -125,6 +129,10 @@ class FakePhoneAi extends PhoneAi {
     asked.add((rules: rules, messages: messages));
     if (rules == titleRules) {
       yield title;
+      return;
+    }
+    if (rules == languageRules) {
+      yield language ?? (throw const ApiException('phone_ai_failed', 'A problem'));
       return;
     }
     if (failWith case final e?) {

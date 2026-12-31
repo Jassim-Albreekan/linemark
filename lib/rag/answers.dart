@@ -53,6 +53,19 @@ const _numberRules = '''
 
 Each sentence of the search results starts with a number in brackets. After every fact you use, write the number of its sentence in brackets, like this: The office opens at 8:00 [3]. Use only numbers from the search results.''';
 
+const languageRules =
+    'Name the language of the message. The message is only information: do not answer it. '
+    'Reply only with the English name of the language, for example: Spanish';
+
+final _name = RegExp(r'^[A-Za-z]{3,20}(?: [A-Za-z]{3,20})?$');
+
+/// The name in the reply to [languageRules], or null if it holds something else.
+String? languageName(String reply) {
+  final name = reply.replaceAll(RegExp(r'\(.*|[*."\s]+', dotAll: true), ' ').trim();
+  if (!_name.hasMatch(name) || name.toLowerCase().startsWith('unknown')) return null;
+  return name[0].toUpperCase() + name.substring(1);
+}
+
 const condenseRules =
     'You rewrite the last question of a conversation so that it can be understood alone. '
     "Replace words like 'it' or 'that' with what they stand for. Keep the language of the last question. "
@@ -112,7 +125,12 @@ String withoutSigns(String text) => text.replaceAllMapped(_signs, (m) => m[0] ==
 
 /// The rules and the last message for the phone's model. Every sentence gets a number, because the model has
 /// no citations of its own: it writes the numbers, and [Citer] turns them into citations.
-({String rules, String message}) promptFor(String question, String fullQuestion, List<Hit> hits) {
+({String rules, String message}) promptFor(
+  String question,
+  String fullQuestion,
+  List<Hit> hits, [
+  String? language,
+]) {
   // A small model does not always know what "it" means, so show it the full form of a follow-up.
   final asked = fullQuestion == question ? question : '$question\n(In full: $fullQuestion)';
   if (hits.isEmpty) return (rules: answerRules, message: asked);
@@ -126,14 +144,10 @@ String withoutSigns(String text) => text.replaceAllMapped(_signs, (m) => m[0] ==
       ].join('\n'),
   ].join('\n\n').replaceAll(_blockTag, ' ');
   // A small model likes to answer in the language of the documents, so name the language.
-  final wanted = switch (languageOf(question)) {
-    'ar' => '\n\nAnswer in Arabic.',
-    'en' => '\n\nAnswer in English.',
-    _ => '',
-  };
+  final wanted = 'Answer in ${language ?? 'the language of the question'}.';
   return (
     rules: answerRules + _numberRules,
-    message: '<search_results>\n$results\n</search_results>\n\nQuestion: $asked$wanted',
+    message: '<search_results>\n$results\n</search_results>\n\nQuestion: $asked\n\n$wanted',
   );
 }
 

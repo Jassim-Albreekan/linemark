@@ -164,12 +164,13 @@ class Assistant {
           }
         }
       } else {
-        var prompt = promptFor(question, full, hits);
+        final language = hits.isEmpty ? null : sureLanguage(question) ?? await _language(question, stop);
+        var prompt = promptFor(question, full, hits, language);
         int room() =>
             _phoneTokens - _answerTokens - mostTokensIn(prompt.rules) - mostTokensIn(prompt.message);
         while (room() < 0 && hits.length > 1) {
           hits = hits.sublist(0, hits.length - 1); // the best ones come first
-          prompt = promptFor(question, full, hits);
+          prompt = promptFor(question, full, hits, language);
         }
         final citer = Citer(hits);
         final turns = [..._newest(history, room()), (mine: true, text: prompt.message)];
@@ -208,6 +209,19 @@ class Assistant {
       final words = phone.write(chatRules, [(mine: true, text: question)], maxTokens: 100);
       final reply = (await _until(words, stop).join()).trim();
       return reply.isEmpty || reply.contains(notCoveredMark) ? null : reply;
+    } on ApiException {
+      return null;
+    }
+  }
+
+  /// The English name of the language of a question, from the AI. A small AI answers in the language of the documents
+  /// if nobody names another one.
+  Future<String?> _language(String question, Completer<void> stop) async {
+    final sample = languageSample(question);
+    final start = sample.length > 300 ? sample.substring(0, 300) : sample;
+    try {
+      final words = phone.write(languageRules, [(mine: true, text: start)], maxTokens: 8);
+      return languageName(await _until(words, stop).join());
     } on ApiException {
       return null;
     }

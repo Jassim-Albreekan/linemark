@@ -377,7 +377,7 @@ abstract class L10n {
   /// No description provided for @emptyNoDocuments.
   ///
   /// In en, this message translates to:
-  /// **'Add a PDF, Word or text file, in Arabic or English. Then ask about it.'**
+  /// **'Add a PDF, Word or text file. Then ask about it.'**
   String get emptyNoDocuments;
 
   /// No description provided for @emptyWithDocuments.
@@ -443,7 +443,7 @@ abstract class L10n {
   /// No description provided for @noDocumentsHint.
   ///
   /// In en, this message translates to:
-  /// **'Add a PDF, Word or text file, in Arabic or English, and ask about it.'**
+  /// **'Add a PDF, Word or text file, and ask about it.'**
   String get noDocumentsHint;
 
   /// No description provided for @reading.

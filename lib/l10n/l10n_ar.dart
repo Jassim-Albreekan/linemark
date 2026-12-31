@@ -150,7 +150,7 @@ class L10nAr extends L10n {
   String get whatToFind => 'عمّ تبحث اليوم؟';
 
   @override
-  String get emptyNoDocuments => 'أضف ملف PDF أو Word أو ملفًا نصيًا، بالعربية أو الإنجليزية، ثم اسأل عنه.';
+  String get emptyNoDocuments => 'أضف ملف PDF أو Word أو ملفًا نصيًا، ثم اسأل عنه.';
 
   @override
   String get emptyWithDocuments => 'عندما تأتي الإجابة من مستند، ترى السطر نفسه.';
@@ -183,7 +183,7 @@ class L10nAr extends L10n {
   String get noDocuments => 'لا توجد مستندات بعد.';
 
   @override
-  String get noDocumentsHint => 'أضف ملف PDF أو Word أو ملفًا نصيًا، بالعربية أو الإنجليزية، واسأل عنه.';
+  String get noDocumentsHint => 'أضف ملف PDF أو Word أو ملفًا نصيًا، واسأل عنه.';
 
   @override
   String get reading => 'جارٍ القراءة...';

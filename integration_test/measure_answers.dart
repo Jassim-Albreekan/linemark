@@ -36,7 +36,20 @@ Future<void> main() async {
   }
   if (!PhoneModel.values.every(ai.has)) return say('Download the AI in the app first.');
 
+  List<Map<String, dynamic>> rows(String name) => [
+    for (final line in File('$_files/$name').readAsLinesSync()) jsonDecode(line) as Map<String, dynamic>,
+  ];
   final golden = jsonDecode(File('$_files/passages.json').readAsStringSync()) as Map<String, dynamic>;
+  await measure(ai, golden, rows('questions.jsonl').where((q) => q['split'] == _split), say);
+}
+
+/// Asks every question once. eval/languages_test.dart uses this too, on a computer.
+Future<void> measure(
+  PhoneAi ai,
+  Map<String, dynamic> golden,
+  Iterable<Map<String, dynamic>> questions,
+  void Function(String) say,
+) async {
   final passages = [
     for (final MapEntry(key: name, :value) in golden.entries)
       if (!name.startsWith('_'))
@@ -65,9 +78,7 @@ Future<void> main() async {
   final count = <String, int>{};
   void add(String name, bool right) => count[name] = (count[name] ?? 0) + (right ? 1 : 0);
   var number = 0, refusable = 0;
-  for (final line in const LineSplitter().convert(File('$_files/questions.jsonl').readAsStringSync())) {
-    final q = jsonDecode(line) as Map<String, dynamic>;
-    if (q['split'] != _split) continue;
+  for (final q in questions) {
     final question = q['question'] as String, evidence = searchText((q['evidence'] ?? '') as String);
     var text = '';
     var sources = const <Citation>[];

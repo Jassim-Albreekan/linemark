@@ -48,7 +48,10 @@ final _digitsAndSigns = RegExp(r'[!-@\[-`{-~]');
 /// Never less than the real number: a model reads digits and signs one by one, for example in a price list.
 int mostTokensIn(String text) => tokensIn(text) + _digitsAndSigns.allMatches(text).length;
 
-final _end = RegExp(r'''(?<=[.!?؟؛])["'”»)\]]*\s+''');
+final _end = RegExp(
+  r'''(?<=[.!?؟؛।۔])["'”»)\]]*\s+|'''
+  r'(?<=[。！？])[」』”）]*\s*', // Chinese and Japanese have no space here
+);
 final _notAnEnd = RegExp(
   r'^[\d٠-٩]{1,2}\.$|' // "1." in front of a list item
   r'(?:^|[\s(])(?:e\.g|i\.e|etc|no|nos|mr|mrs|ms|dr|eng|vs|art|sec|fig|approx|[A-Z]|د|م|أ)\.$',
@@ -56,7 +59,7 @@ final _notAnEnd = RegExp(
 );
 final _smallLetter = RegExp(r'\p{Ll}', unicode: true);
 
-/// Cuts a text into sentences, in Arabic and English.
+/// Cuts a text into sentences.
 List<String> sentencesOf(String text) {
   text = text.trim();
   final out = <String>[];

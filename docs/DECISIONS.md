@@ -203,3 +203,13 @@ Measured with `eval/phone_search.py` on this computer, and in the x86 Android em
 - **A picture** is at most 8192 pixels high, because many phones cannot draw more. Longer answers can be shared as PDF or text.
 - **The language of a clipping** is that of the answer, not of the app.
 - **Messages from code and from the cloud function** stay English sentences. The app knows them and shows them in its language.
+
+## The language of an answer (31 December 2026)
+
+- **A small model needs the name of the language.** Gemma 4 E2B answers in the language of the documents, even when the rules ask for
+  that of the question. Version 1.0.0 named only Arabic and English, so French got an English answer. On 19 questions in 8 other
+  languages, 2 answers were in the right one.
+- **General sentences were not enough.** Three were tried, such as "Answer in the language of the question". About 13 of 19 were right.
+- **Now the app asks first.** Arabic and most English questions are known from their letters and small words. For all others the AI says the name of the
+  language in one short call, 0.14 s on a computer, not measured on a phone. Then the prompt says "Answer in French." 18 of 19 were
+  right, and 23 of 23 on questions kept aside: [results](../eval/results/languages.md).

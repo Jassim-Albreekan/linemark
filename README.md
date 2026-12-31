@@ -86,8 +86,11 @@ aside until the end.
 | The answer cites the right passage | 32 of 33 | **16 of 17** |
 | Questions without an answer are refused | 7 of 7 | **3 of 3** |
 
-In the one miss, the app said that the documents do not cover the question. It did not make up an answer. You can read
-[all 20 questions and answers](eval/results/phone-final.md).
+In the one miss, the app said that the documents do not cover the question. You can read
+[all 20 questions and answers](eval/results/phone-final.md). When the same question was asked again on a computer, the AI gave a wrong answer.
+
+**Other languages:** 23 more questions in 14 languages, from French to Korean, about the same documents. All 23 answers came in the language of the
+question, 18 of 19 were found, and 4 of 4 without an answer were refused. [All questions and answers](eval/results/languages.md).
 
 How sure is this? It is a small test. Claude Code wrote the documents and the questions, and no person has reviewed them yet. Real collections are larger and
 harder. [`eval/`](eval) has everything to repeat it with other documents.
@@ -175,8 +178,9 @@ build, chose the name, the design and the models, set the limits for money and d
 
 - The iPhone version is built and tested on a simulator, never on a real iPhone. There is no iPhone download.
 - One phone was measured. A phone with 6 GB of memory was not tried.
-- Only Arabic and English were tested. For now, the AI on the phone answers a question in another language with Latin letters, such as
-  French, in English.
+- Languages other than Arabic and English were tested with 42 questions, and with 5 short texts in French, German, Spanish, Turkish and
+  Chinese. No long documents. The fixed sentences of the
+  app, such as "Your documents do not cover this", and the voice that reads aloud are only in Arabic and English.
 - Paper can be read in Arabic and English only.
 - Arabic-Indic digits (٣٠) on paper cannot be read yet. The app marks them for checking.
 - The marks on a scan are a help, not a promise. In one test, a smudged name was read wrong and not marked.

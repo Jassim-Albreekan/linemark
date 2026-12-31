@@ -24,3 +24,12 @@ adb logcat -s flutter | grep MEASURE
 ```
 
 `SPLIT=test` asks the 20 questions kept aside. Install the normal app again afterwards.
+
+## Measure other languages
+
+`languages.jsonl` has 42 questions in 14 languages about the same documents. This asks the real AI on a computer. `LINEMARK_AI` is a folder with the two
+files named in `lib/Providers/phone_ai.dart`. On Windows, `LLAMADART_NATIVE_LIB_DIR` must be the full path of `build\native_assets\windows`.
+
+```bash
+LINEMARK_AI=/path/to/files SPLIT=test flutter test eval/languages_test.dart
+```

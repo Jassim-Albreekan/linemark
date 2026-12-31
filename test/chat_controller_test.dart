@@ -271,6 +271,30 @@ void main() {
     expect(last.messages.last.text, contains('(In full: full: And annual leave next year?)'));
   });
 
+  test('the AI is told in which language to answer', () async {
+    await start();
+    Future<String> lineFor(String text) async {
+      chat.send(text);
+      await settle();
+      return world.phone.asked
+          .lastWhere((a) => a.rules.startsWith(answerRules))
+          .messages
+          .last
+          .text
+          .split('\n')
+          .last;
+    }
+
+    expect(await lineFor('What is the annual leave?'), 'Answer in English.');
+    expect(world.phone.asked.where((a) => a.rules == languageRules), isEmpty, reason: 'no extra waiting');
+    expect(await lineFor('Annual leave, combien ?'), 'Answer in French.');
+    world.phone.language = 'I do not know';
+    expect(await lineFor('Annual leave, quand ?'), 'Answer in the language of the question.');
+    world.phone.language = null;
+    expect(await lineFor('Annual leave, pourquoi ?'), 'Answer in the language of the question.');
+    expect(chat.messages!.last.status, 'complete');
+  });
+
   test('an error can be retried, and the question is saved only once', () async {
     await start();
     world.phone.failWith = const ApiException('phone_ai_failed', 'A problem');

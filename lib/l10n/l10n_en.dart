@@ -151,7 +151,7 @@ class L10nEn extends L10n {
   String get whatToFind => 'What do you want to find?';
 
   @override
-  String get emptyNoDocuments => 'Add a PDF, Word or text file, in Arabic or English. Then ask about it.';
+  String get emptyNoDocuments => 'Add a PDF, Word or text file. Then ask about it.';
 
   @override
   String get emptyWithDocuments => 'When an answer comes from a document, you see the exact line.';
@@ -184,7 +184,7 @@ class L10nEn extends L10n {
   String get noDocuments => 'No documents yet.';
 
   @override
-  String get noDocumentsHint => 'Add a PDF, Word or text file, in Arabic or English, and ask about it.';
+  String get noDocumentsHint => 'Add a PDF, Word or text file, and ask about it.';
 
   @override
   String get reading => 'Reading...';
