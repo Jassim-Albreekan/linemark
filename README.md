@@ -58,25 +58,7 @@ The recordings show the real app in an Android emulator, with the AI running on 
 
 ## How the RAG works
 
-```mermaid
-flowchart TB
-  subgraph add["1. Add a document"]
-    F["PDF, Word, text<br>or a photo of paper"] --> R["Read the text<br>Arabic in the right order, OCR for photos"]
-    R --> C["Cut into passages<br>about 250 tokens, never inside a sentence"]
-    C --> E["Turn each passage into a vector<br>EmbeddingGemma, on the phone"]
-  end
-  subgraph ask["2. Ask"]
-    Q["Question<br>a follow-up is made complete first"] --> V["Turn it into a vector"]
-    V --> S["Find the 6 closest passages<br>cosine similarity, on the phone"]
-    E -.-> S
-    S -->|nothing fits| N["'Your documents do not cover this'"]
-    S -->|passages found| A["The AI writes the answer<br>only from these passages, with a number for each source"]
-  end
-  subgraph prove["3. Prove"]
-    A --> K["Check each number<br>a number without a passage is removed"]
-    K --> L["Show the sentence<br>on the real page, with the line marked"]
-  end
-```
+<img src="docs/rag.svg" width="980" alt="Add a document: read, split and embed it. Ask: embed the question, retrieve the 6 closest passages, generate the answer from them. Prove: check each number, find the sentence, mark the line on the page.">
 
 | Step | How | Code |
 | --- | --- | --- |
