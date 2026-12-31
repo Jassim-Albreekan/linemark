@@ -1,12 +1,22 @@
 import 'dart:async';
-import 'package:aia_app_ui/Pages/chat_screen.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
-import 'package:uuid/uuid.dart';
 
+import '../Providers/app_life.dart';
+import '../Providers/sign_out.dart';
+import '../Providers/user_model.dart';
+import '../Widgets/brand.dart';
+import '../Widgets/common.dart';
+import 'home_page.dart';
+import '../Widgets/glyphs.dart';
+import '../Widgets/line_icon.dart';
+import '../words.dart';
+
+/// Every signed-in user passes through here: it creates the profile, and waits for the email check.
 class EmailVer extends StatefulWidget {
-  const EmailVer({Key? key}) : super(key: key);
+  const EmailVer({super.key, required this.user});
+  final User user;
 
   @override
   State<EmailVer> createState() => _EmailVerState();
@@ -14,7 +24,6 @@ class EmailVer extends StatefulWidget {
 
 class _EmailVerState extends State<EmailVer> {
   final _auth = FirebaseAuth.instance;
-  final String firstChatId = Uuid().v1();
 
   bool isEmailVerified = false;
   Timer? _verificationTimer;
@@ -22,6 +31,12 @@ class _EmailVerState extends State<EmailVer> {
   @override
   void initState() {
     super.initState();
+    ensureUserProfile(
+      FirebaseFirestore.instance,
+      uid: widget.user.uid,
+      email: widget.user.email,
+      displayName: widget.user.displayName,
+    ).catchError((Object _) {}); // offline: it runs again at the next start
     isEmailVerified = _auth.currentUser?.emailVerified ?? false;
     if (!isEmailVerified) {
       _sendVerification();
@@ -31,56 +46,26 @@ class _EmailVerState extends State<EmailVer> {
 
   void _startVerificationCheck() {
     _verificationTimer = Timer.periodic(const Duration(seconds: 3), (_) async {
-      await _auth.currentUser?.reload();
-      final verified = _auth.currentUser?.emailVerified ?? false;
-      if (verified && mounted) {
-        setState(() => isEmailVerified = true);
+      if (appIsAway) return;
+      try {
+        await _auth.currentUser?.reload();
+        if (!(_auth.currentUser?.emailVerified ?? false)) return;
+        // The old token still says "not verified", and the server would refuse it.
+        await _auth.currentUser?.getIdToken(true);
         _verificationTimer?.cancel();
-        await _initializeFirstChat();
+        if (mounted) setState(() => isEmailVerified = true);
+      } on FirebaseAuthException {
+        // No connection. The timer tries again.
       }
     });
-  }
-
-  Future<void> _initializeFirstChat() async {
-    final timeNow = DateTime.now();
-    final chat = {
-      'chatId': firstChatId,
-      'chatTitle': 'First chat',
-      'lastmessageTime': timeNow,
-    };
-    await FirebaseFirestore.instance
-        .collection('users')
-        .doc(_auth.currentUser!.uid)
-        .collection('chats')
-        .doc(firstChatId)
-        .set(chat);
-    final messageId = Uuid().v4();
-    final message = {
-      'messageId': messageId,
-      'message': 'Welcome to the new Chat, how can I help you',
-      'sentTime': timeNow,
-      'isSentByMe': false,
-    };
-    await FirebaseFirestore.instance
-        .collection('users')
-        .doc(_auth.currentUser!.uid)
-        .collection('chats')
-        .doc(firstChatId)
-        .collection('messages')
-        .doc(messageId)
-        .set(message);
   }
 
   Future<void> _sendVerification() async {
     try {
       final user = _auth.currentUser!;
       await user.sendEmailVerification();
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text(e.toString())));
-      }
+    } on Exception {
+      if (mounted) tell(ScaffoldMessenger.of(context), context.words.emailNotSent);
     }
   }
 
@@ -93,50 +78,28 @@ class _EmailVerState extends State<EmailVer> {
   @override
   Widget build(BuildContext context) {
     if (isEmailVerified) {
-      return const ChatScreen();
+      return HomePage(user: widget.user);
     }
-    return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      appBar: AppBar(
-        backgroundColor: Theme.of(context).primaryColor,
-        title: const Text(
-          'Verify Your Email',
-          style: TextStyle(color: Colors.white),
+    return BrandPage(
+      title: context.words.checkEmail,
+      children: [
+        Text(
+          context.words.sentLink(widget.user.email ?? context.words.yourEmail),
+          style: Theme.of(context).textTheme.bodyLarge,
         ),
-        centerTitle: true,
-      ),
-      body: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            const Text(
-              'A verification email has been sent to your email',
-              style: TextStyle(
-                fontSize: 20,
-                fontWeight: FontWeight.bold,
-                color: Colors.white,
-              ),
-              textAlign: TextAlign.center,
-            ),
-            const SizedBox(height: 24),
-            ResendEmailButton(onSend: _sendVerification),
-            const SizedBox(height: 8),
-            TextButton(
-              onPressed: () => _auth.signOut(),
-              style: TextButton.styleFrom(foregroundColor: Colors.white),
-              child: const Text('Cancel', style: TextStyle(fontSize: 24)),
-            ),
-          ],
-        ),
-      ),
+        const SizedBox(height: 24),
+        ResendEmailButton(onSend: _sendVerification),
+        const SizedBox(height: 8),
+        TextButton(onPressed: signOut, child: Text(context.words.otherAccount)),
+      ],
     );
   }
 }
 
+/// Sends the email again, at most once a minute.
 class ResendEmailButton extends StatefulWidget {
   final Future<void> Function() onSend;
-  const ResendEmailButton({Key? key, required this.onSend}) : super(key: key);
+  const ResendEmailButton({super.key, required this.onSend});
 
   @override
   State<ResendEmailButton> createState() => _ResendEmailButtonState();
@@ -175,23 +138,17 @@ class _ResendEmailButtonState extends State<ResendEmailButton> {
 
   @override
   Widget build(BuildContext context) {
-    return ElevatedButton.icon(
-      onPressed:
-          _counter == 0
-              ? () async {
+    return Pressing(
+      enabled: _counter == 0,
+      child: FilledButton.icon(
+        onPressed: _counter == 0
+            ? () async {
                 await widget.onSend();
-                _startCountdown();
+                if (mounted) _startCountdown();
               }
-              : null,
-      style: ButtonStyle(
-        backgroundColor: WidgetStateProperty.all(
-          Theme.of(context).primaryColor,
-        ),
-      ),
-      icon: const Icon(Icons.email, size: 32, color: Colors.white),
-      label: Text(
-        _counter == 0 ? 'Resend Email' : 'Wait $_counter s',
-        style: const TextStyle(fontSize: 24, color: Colors.white),
+            : null,
+        icon: LineIcon(Glyph.mail, active: _counter > 0),
+        label: Text(_counter == 0 ? context.words.sendEmailAgain : context.words.sendAgainIn(_counter)),
       ),
     );
   }

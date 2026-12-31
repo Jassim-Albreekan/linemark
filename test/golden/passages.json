@@ -1,0 +1,1190 @@
+{
+ "delivery-and-returns.pdf": {
+  "pages": 2,
+  "passages": [
+   {
+    "sentences": [
+     "Delivery and Returns",
+     "Najd Falcon Equipment Rental is a fictional company made for this demo.",
+     "Delivery times",
+     "Orders confirmed before 13:00 are delivered on the next working day inside Riyadh.",
+     "Deliveries to Jeddah and Dammam take two to three working days.",
+     "There are no deliveries on Fridays."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "Delivery and Returns"
+   },
+   {
+    "sentences": [
+     "At the site",
+     "The customer prepares a free, flat area for unloading and sends one person to sign the delivery note.",
+     "The driver waits 45 minutes free of charge.",
+     "After that, waiting costs 120 SAR per hour.",
+     "Photographs of the machine are taken before the driver leaves."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "At the site"
+   },
+   {
+    "sentences": [
+     "Returning a machine",
+     "Tell us 24 hours before you want the machine to be collected.",
+     "Diesel machines are returned with a full tank.",
+     "If the tank is not full, missing fuel is charged at 3 SAR per litre plus a service fee of 75 SAR.",
+     "Cleaning",
+     "Machines are returned free of mud and concrete.",
+     "A cleaning fee of 400 SAR is charged for very dirty machines.",
+     "Paint and dried concrete can cost more, and we send photographs before we charge."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "Returning a machine"
+   },
+   {
+    "sentences": [
+     "Lost parts",
+     "A lost key costs 150 SAR.",
+     "A missing forklift battery charger costs 2,800 SAR."
+    ],
+    "pages": [
+     2,
+     2,
+     2
+    ],
+    "heading": "Lost parts"
+   }
+  ]
+ },
+ "hr-policy.pdf": {
+  "pages": 3,
+  "passages": [
+   {
+    "sentences": [
+     "HR Policy",
+     "Najd Falcon Equipment Rental is a fictional company made for this demo.",
+     "Working hours",
+     "Office staff work Sunday to Thursday, from 8:00 to 17:00, with a one-hour lunch break.",
+     "Yard staff work in two shifts.",
+     "The morning shift starts at 6:00 and the evening shift starts at 14:00.",
+     "During Ramadan, Muslim employees work no more than six hours a day."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "HR Policy"
+   },
+   {
+    "sentences": [
+     "Probation",
+     "Every new employee has a probation period of 90 days.",
+     "The manager gives written feedback after 45 days.",
+     "The probation period can be extended once, to a total of 180 days, if both sides agree in writing.",
+     "Overtime",
+     "Overtime needs written approval from the direct manager before the work starts.",
+     "Each overtime hour is paid at 150% of the basic hourly wage.",
+     "Overtime is paid with the salary of the following month."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "Probation"
+   },
+   {
+    "sentences": [
+     "Salaries",
+     "Salaries are paid on the 27th of every month.",
+     "If the 27th is a Friday or Saturday, the salary is paid on the Thursday before.",
+     "Questions about a payslip go to payroll within 30 days.",
+     "Travel expenses",
+     "Employees who travel for work receive 350 SAR per day for meals and small costs inside Saudi Arabia.",
+     "Hotels are booked by the travel desk, not by the employee.",
+     "Receipts must be submitted within 10 working days after the trip.",
+     "Late receipts are not paid without the approval of the finance manager."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "Salaries"
+   },
+   {
+    "sentences": [
+     "Remote work",
+     "Office staff can work from home up to two days a week after the probation period.",
+     "Sunday is an office day for everyone.",
+     "Yard and delivery staff cannot work remotely.",
+     "Training budget",
+     "Each employee has a yearly training budget of 4,000 SAR.",
+     "The budget does not carry over to the next year.",
+     "An employee who leaves within six months after a paid course pays back half of its cost."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3
+    ],
+    "heading": "Remote work"
+   },
+   {
+    "sentences": [
+     "Leaving the company",
+     "An employee who wants to resign gives 60 days' written notice.",
+     "During probation the notice is 14 days.",
+     "Company laptops, badges and vehicle keys are returned on the last working day.",
+     "Complaints",
+     "Complaints about behaviour go to the HR manager or to the anonymous line, extension 440.",
+     "HR confirms every complaint within three working days and finishes the review within 30 days.",
+     "Nobody may be punished for an honest complaint."
+    ],
+    "pages": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "heading": "Leaving the company"
+   }
+  ]
+ },
+ "it-and-data-policy.txt": {
+  "pages": null,
+  "passages": [
+   {
+    "sentences": [
+     "IT and Data Policy",
+     "Najd Falcon Equipment Rental is a fictional company made for this demo.",
+     "Passwords",
+     "Passwords have at least 14 characters and are changed only when there is a reason to believe that somebody else knows them.",
+     "Two-step sign-in is required for email, finance and the customer portal."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "IT and Data Policy"
+   },
+   {
+    "sentences": [
+     "Lost devices",
+     "Report a lost laptop or phone to the IT desk within one hour, at extension 200.",
+     "IT deletes the data on the device remotely.",
+     "Customer data",
+     "Customer contracts are stored for ten years after the end of the rental.",
+     "Copies of identity cards are deleted after 12 months.",
+     "Customer data must not be sent to private email addresses or typed into public AI tools."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "Lost devices"
+   },
+   {
+    "sentences": [
+     "Software",
+     "Only the IT desk installs software.",
+     "New software needs a security check, which takes up to five working days.",
+     "Backups",
+     "Backups run every night at 2:00 and are kept for 35 days.",
+     "A restore test is done every three months.",
+     "Machine trackers",
+     "Every rented machine has a GPS tracker.",
+     "The location is stored for 90 days and is used only for theft, maintenance and collection.",
+     "Trackers are not used to check how customers work."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "Software"
+   }
+  ]
+ },
+ "product-guide.pdf": {
+  "pages": 4,
+  "passages": [
+   {
+    "sentences": [
+     "Product Guide",
+     "Technical data of the most requested machines.",
+     "Najd Falcon Equipment Rental is a fictional company.",
+     "Forklift FL-250",
+     "The FL-250 is a diesel forklift.",
+     "It lifts up to 2,500 kg to a height of 4.7 metres.",
+     "The tank holds 60 litres, which is enough for about 14 hours of normal work.",
+     "It is made for outdoor yards and must not be used in closed rooms, because of the exhaust gas."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "Product Guide"
+   },
+   {
+    "sentences": [
+     "Electric forklift FL-180E",
+     "The FL-180E is an electric forklift for warehouses.",
+     "It lifts up to 1,800 kg to a height of 5.5 metres.",
+     "A full charge takes 8 hours and lasts for one shift of about 7 hours.",
+     "It needs a flat, dry floor.",
+     "Generator GN-80",
+     "The GN-80 generator delivers 80 kVA at 400 volts.",
+     "At full load it uses 17 litres of diesel per hour.",
+     "The noise level is 68 dB at a distance of 7 metres.",
+     "The oil must be checked every day before the start."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "Electric forklift FL-180E"
+   },
+   {
+    "sentences": [
+     "Generator GN-20",
+     "The GN-20 is a small generator with 20 kVA for site offices and events.",
+     "It uses 4.5 litres of diesel per hour at full load.",
+     "It weighs 890 kg and has a built-in frame for lifting by crane.",
+     "Excavator EX-210",
+     "The EX-210 is a tracked excavator of 21 tonnes.",
+     "The maximum digging depth is 6.7 metres and the bucket holds 1.0 cubic metre.",
+     "It is always transported on a low-loader truck.",
+     "A hydraulic breaker for rock is available as an extra."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "heading": "Generator GN-20"
+   },
+   {
+    "sentences": [
+     "Scissor lift SL-12",
+     "The SL-12 is an electric scissor lift with a working height of 12 metres.",
+     "The platform carries 320 kg, which is two people with tools.",
+     "Do not use it outdoors when the wind is faster than 28 km/h.",
+     "Mobile crane CR-40",
+     "The CR-40 crane lifts up to 40 tonnes at a radius of 3 metres.",
+     "It is only rented with our own operator.",
+     "The customer provides a lifting plan at least three working days before the job."
+    ],
+    "pages": [
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4
+    ],
+    "heading": "Scissor lift SL-12"
+   },
+   {
+    "sentences": [
+     "Light tower LT-9",
+     "The LT-9 light tower has a mast of 9 metres and four LED lamps.",
+     "It lights an area of about 5,000 square metres.",
+     "The tank lasts 150 hours, so it needs fuel about once a week when it runs every night."
+    ],
+    "pages": [
+     4,
+     4,
+     4,
+     4
+    ],
+    "heading": "Light tower LT-9"
+   }
+  ]
+ },
+ "rental-terms.docx": {
+  "pages": null,
+  "passages": [
+   {
+    "sentences": [
+     "Rental Terms",
+     "Terms for customers of Najd Falcon Equipment Rental, a fictional company made for this demo.",
+     "Rental period",
+     "The minimum rental period is one day.",
+     "A rental day has up to 10 operating hours.",
+     "Each extra operating hour costs one tenth of the daily price."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "Rental Terms"
+   },
+   {
+    "sentences": [
+     "Cancellation",
+     "A booking can be cancelled free of charge until 72 hours before delivery.",
+     "After that, the customer pays one day of rent.",
+     "If the machine is already on the way, the delivery fee is also charged.",
+     "Late payment",
+     "Invoices are due within 30 days.",
+     "After that, a late payment fee of 2% per month is added.",
+     "After 60 days without payment, the company can collect the machine."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "Cancellation"
+   },
+   {
+    "sentences": [
+     "Late return",
+     "If a machine is returned late without an extension, the customer pays 125% of the daily price for each late day.",
+     "Damage and insurance",
+     "Normal wear is included in the price.",
+     "For accidental damage the customer pays at most 5,000 SAR per event, if the accident was reported within 24 hours.",
+     "Damage caused on purpose or by an unlicensed operator is not covered and is paid in full."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "Late return"
+   },
+   {
+    "sentences": [
+     "Use in other countries",
+     "Machines may not leave Saudi Arabia without written permission from the operations director.",
+     "Subletting",
+     "The customer may not rent the machine to a third party."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "Use in other countries"
+   }
+  ]
+ },
+ "site-safety-rules.pdf": {
+  "pages": 3,
+  "passages": [
+   {
+    "sentences": [
+     "Site Safety Rules",
+     "These rules apply in every yard of Najd Falcon Equipment Rental, a fictional company.",
+     "Protective equipment",
+     "Everyone in the yard wears a helmet, safety boots and a high-visibility vest.",
+     "Hearing protection is required near running generators.",
+     "Visitors receive a helmet and a vest at gate 3."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "Site Safety Rules"
+   },
+   {
+    "sentences": [
+     "Traffic",
+     "The speed limit in the yard is 10 km/h.",
+     "Pedestrians use the green lanes only.",
+     "Drivers sound the horn at every corner, and no phone may be used while driving.",
+     "Accidents",
+     "Report every accident to the safety officer within 30 minutes, also when nobody is hurt.",
+     "If a person is injured, call 997 first.",
+     "Do not move the machine until the safety officer has taken photographs.",
+     "The written report is due within 24 hours."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "Traffic"
+   },
+   {
+    "sentences": [
+     "Fire",
+     "Fire extinguishers are checked every six months.",
+     "If a fire cannot be put out in one minute, leave the area and go to assembly point B, next to the main gate.",
+     "Never use water on electrical or fuel fires.",
+     "Heat",
+     "From 15 June to 15 September, no work is allowed in direct sun between 12:00 and 15:00.",
+     "Workers take a break of 10 minutes in the shade every hour when the temperature is above 40 degrees.",
+     "Cold water must be available within 50 metres."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3
+    ],
+    "heading": "Fire"
+   },
+   {
+    "sentences": [
+     "Working at height",
+     "A harness is required above 1.8 metres.",
+     "The harness is inspected before each use and replaced after five years or after any fall.",
+     "Work at height stops when the wind is faster than 38 km/h."
+    ],
+    "pages": [
+     3,
+     3,
+     3,
+     3
+    ],
+    "heading": "Working at height"
+   }
+  ]
+ },
+ "support-faq.md": {
+  "pages": null,
+  "passages": [
+   {
+    "sentences": [
+     "Support FAQ",
+     "Najd Falcon Equipment Rental is a fictional company made for this demo.",
+     "How do I report a broken machine?",
+     "Call the support line at extension 911 or use the Report button in the customer portal.",
+     "Have the machine number ready.",
+     "It is on the yellow plate next to the main switch."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "Support FAQ"
+   },
+   {
+    "sentences": [
+     "How fast do you repair a machine?",
+     "A technician arrives within 4 hours inside Riyadh and within 24 hours in other cities.",
+     "If the machine cannot be repaired within 24 hours, you receive a replacement at no extra cost.",
+     "Do I pay rent while the machine is broken?",
+     "No. Rent stops from the moment you report the fault until the machine works again.",
+     "This does not apply if the damage was caused by wrong use."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "How fast do you repair a machine?"
+   },
+   {
+    "sentences": [
+     "What fuel do I use?",
+     "Use only diesel that follows the local standard for all diesel machines.",
+     "Damage caused by petrol or mixed fuel is paid by the customer.",
+     "Can I extend my rental?",
+     "Yes.",
+     "Ask for an extension at least 48 hours before the end date.",
+     "The daily price stays the same if there is no other booking for the machine."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "What fuel do I use?"
+   },
+   {
+    "sentences": [
+     "How do I reset the portal password?",
+     "Choose \"Forgot password\" on the sign-in page.",
+     "The link in the email works for 30 minutes.",
+     "After five wrong attempts the account is locked for one hour.",
+     "When is support open?",
+     "The support line is open every day from 6:00 to 22:00.",
+     "Outside these hours, an emergency technician answers only for cranes and generators."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "How do I reset the portal password?"
+   }
+  ]
+ },
+ "أسئلة العملاء.docx": {
+  "pages": null,
+  "passages": [
+   {
+    "sentences": [
+     "أسئلة العملاء",
+     "شركة صقر نجد لتأجير المعدات شركة خيالية أُنشئت لهذا العرض التجريبي.",
+     "كيف أفتح حساب عميل جديد؟",
+     "يحتاج العميل إلى سجل تجاري ساري المفعول وشهادة ضريبة القيمة المضافة وهوية المفوّض بالتوقيع.",
+     "تستغرق الموافقة على الحساب يومي عمل."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "أسئلة العملاء"
+   },
+   {
+    "sentences": [
+     "ما طرق الدفع المتاحة؟",
+     "يمكن الدفع بالتحويل البنكي أو ببطاقة مدى أو بالبطاقة الائتمانية.",
+     "لا نقبل الدفع النقدي للمبالغ التي تزيد على 5,000 ريال."
+    ],
+    "pages": [
+     null,
+     null,
+     null
+    ],
+    "heading": "ما طرق الدفع المتاحة؟"
+   },
+   {
+    "sentences": [
+     "هل يوجد تأمين مسترد؟",
+     "نعم، يدفع العميل الجديد تأمينًا يساوي أجرة سبعة أيام.",
+     "يُعاد التأمين خلال عشرة أيام عمل بعد فحص المعدة.",
+     "العملاء الذين أكملوا سنة بدون تأخير في السداد معفون من التأمين."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "هل يوجد تأمين مسترد؟"
+   },
+   {
+    "sentences": [
+     "هل يمكنني زيارة الساحة قبل الاستئجار؟",
+     "نعم، تستقبل ساحة الرياض الزوار من الأحد إلى الخميس بين الساعة 9:00 والساعة 15:00.",
+     "يجب حجز الموعد قبل يوم واحد وارتداء حذاء السلامة أثناء الزيارة."
+    ],
+    "pages": [
+     null,
+     null,
+     null
+    ],
+    "heading": "هل يمكنني زيارة الساحة قبل الاستئجار؟"
+   },
+   {
+    "sentences": [
+     "هل توفرون تدريبًا على المعدات؟",
+     "نقدم تدريبًا مجانيًا مدته ساعتان عند أول تسليم.",
+     "أما دورة مشغّل الرافعة الشوكية المعتمدة فمدتها ثلاثة أيام وتكلفتها 900 ريال للشخص."
+    ],
+    "pages": [
+     null,
+     null,
+     null
+    ],
+    "heading": "هل توفرون تدريبًا على المعدات؟"
+   },
+   {
+    "sentences": [
+     "كيف أحصل على الفاتورة؟",
+     "تصل الفاتورة الإلكترونية إلى بريد العميل في أول يوم من كل شهر.",
+     "يمكن الاعتراض على الفاتورة خلال 15 يومًا من تاريخ إصدارها."
+    ],
+    "pages": [
+     null,
+     null,
+     null
+    ],
+    "heading": "كيف أحصل على الفاتورة؟"
+   }
+  ]
+ },
+ "دليل الموظف الجديد.pdf": {
+  "pages": 2,
+  "passages": [
+   {
+    "sentences": [
+     "دليل الموظف الجديد",
+     "أهلًا بك في شركة صقر نجد لتأجير المعدات، وهي شركة خيالية أُنشئت لهذا العرض التجريبي.",
+     "اليوم الأول",
+     "احضر إلى مبنى الإدارة في الدور الثاني الساعة 8:30 صباحًا.",
+     "أحضر معك الهوية الوطنية أو الإقامة وصورة من المؤهل ورقم الحساب البنكي.",
+     "ستستلم بطاقة الدخول والحاسوب من قسم تقنية المعلومات قبل الظهر."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "دليل الموظف الجديد"
+   },
+   {
+    "sentences": [
+     "التأمين الطبي",
+     "يبدأ التأمين الطبي من أول يوم عمل ويشمل الزوج وحتى ثلاثة أبناء.",
+     "تصل بطاقة التأمين خلال أسبوعين.",
+     "تتحمل الشركة 80% من تكلفة علاج الأسنان حتى 2,000 ريال في السنة."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "التأمين الطبي"
+   },
+   {
+    "sentences": [
+     "المرشد",
+     "لكل موظف جديد مرشد من القسم نفسه خلال أول ستة أسابيع.",
+     "يلتقي الموظف بمرشده مرة كل أسبوع لمدة نصف ساعة.",
+     "التدريب الإلزامي",
+     "يكمل كل موظف دورة السلامة خلال أول سبعة أيام.",
+     "ويكمل موظفو المكاتب دورة حماية البيانات خلال الشهر الأول.",
+     "لا يُسمح بدخول الساحة قبل اجتياز دورة السلامة."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "المرشد"
+   },
+   {
+    "sentences": [
+     "المواصلات والسكن",
+     "توفر الشركة حافلة مجانية من محطة المترو إلى الساحة كل 20 دقيقة بين الساعة 5:30 والساعة 9:00 صباحًا.",
+     "ويبلغ بدل السكن 25% من الراتب الأساسي."
+    ],
+    "pages": [
+     2,
+     2,
+     2
+    ],
+    "heading": "المواصلات والسكن"
+   },
+   {
+    "sentences": [
+     "مكافأة الترشيح",
+     "إذا رشحت شخصاً وتم توظيفه، تحصل على مكافأة قدرها 1,500 ريال بعد أن يكمل فترة التجربة."
+    ],
+    "pages": [
+     2,
+     2
+    ],
+    "heading": "مكافأة الترشيح"
+   }
+  ]
+ },
+ "سلامة الرافعات الشوكية.pdf": {
+  "pages": 2,
+  "passages": [
+   {
+    "sentences": [
+     "سلامة الرافعات الشوكية",
+     "تخص هذه التعليمات سائقي الرافعات الشوكية في شركة صقر نجد، وهي شركة خيالية.",
+     "شروط السائق",
+     "يجب ألا يقل عمر السائق عن 21 سنة وأن يحمل رخصة رافعة شوكية سارية.",
+     "يخضع كل سائق لفحص نظر سنوي.",
+     "تُسحب بطاقة القيادة الداخلية لمدة شهر عند أول مخالفة خطيرة."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "سلامة الرافعات الشوكية"
+   },
+   {
+    "sentences": [
+     "الفحص اليومي",
+     "يفحص السائق الإطارات والفرامل والشوكات ومستوى الزيت قبل كل وردية.",
+     "تُسجَلّ النتيجة في البطاقة الزرقاء المعلقة خلف المقعد.",
+     "إذا وجد السائق عطلًا في الفرامل، يضع بطاقة حمراء ولا يشغّل الرافعة."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "الفحص اليومي"
+   },
+   {
+    "sentences": [
+     "أثناء القيادة",
+     "تُحمل الحمولة على ارتفاع 15 سنتيمترًا من الأرض أثناء السير.",
+     "يُمنع نقل الأشخاص على الشوكات منعاً باتاً.",
+     "عند النزول على منحدر، تكون الحمولة في اتجاه أعلى المنحدر."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "أثناء القيادة"
+   },
+   {
+    "sentences": [
+     "التزود بالوقود والشحن",
+     "يُطفأ المحرك قبل التزود بالوقود.",
+     "يُمنع التدخين ضمن مسافة 10 أمتار من محطة الشحن.",
+     "لا تُشحن البطارية إلا في غرفة جيدة التهوية."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "التزود بالوقود والشحن"
+   },
+   {
+    "sentences": [
+     "نهاية الوردية",
+     "تُخفض الشوكات إلى الأرض ويُسحب المفتاح ويُسلَّم إلى مشرف الساحة.",
+     "لا تُترك الرافعة أمام مخارج الطوارئ أو طفايات الحريق."
+    ],
+    "pages": [
+     2,
+     2,
+     2
+    ],
+    "heading": "نهاية الوردية"
+   }
+  ]
+ },
+ "سياسة الإجازات.pdf": {
+  "pages": 3,
+  "passages": [
+   {
+    "sentences": [
+     "سياسة الإجازات",
+     "شركة صقر نجد لتأجير المعدات شركة خيالية أُنشئت لهذا العرض التجريبي.",
+     "الإجازة السنوية",
+     "يحصل الموظف على 21 يوم عمل إجازة سنوية مدفوعة الأجر عن كل سنة خدمة.",
+     "تزيد الإجازة إلى 30 يوم عمل بعد إكمال خمس سنوات متصلة في الشركة.",
+     "يُقدَّم الطلب قبل أسبوعين على الأقل من بداية الإجازة عبر نظام الموارد البشرية."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "سياسة الإجازات"
+   },
+   {
+    "sentences": [
+     "ترحيل الرصيد",
+     "يمكن ترحيل 10 أيام كحد أقصى من رصيد الإجازة السنوية إلى السنة التالية.",
+     "تسقط الأيام المرحّلة إذا لم تُستخدم قبل نهاية شهر مارس.",
+     "لا تدفع الشركة بدلًا نقديًا عن الأيام غير المستخدمة إلا عند انتهاء الخدمة."
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "ترحيل الرصيد"
+   },
+   {
+    "sentences": [
+     "الإجازة المرضية",
+     "على الموظف المريض إبلاغ مديره قبل الساعة 9:00 صباحًا في اليوم نفسه.",
+     "إذا زادت الإجازة المرضية على يومين، يجب تقديم تقرير طبي خلال ثلاثة أيام.",
+     "تُدفع أول 30 يومًا من الإجازة المرضية في السنة بأجر كامل، ثم 60 يومًا بثلاثة أرباع الأجر."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "الإجازة المرضية"
+   },
+   {
+    "sentences": [
+     "إجازة الأمومة والأبوة",
+     "تستحق الموظفة إجازة أمومة مدتها اثنا عشر أسبوعاً بأجر كامل.",
+     "ويستحق الموظف إجازة أبوة مدتها ثلاثة أيام خلال أسبوع من الولادة.",
+     "يمكن للأم العائدة إلى العمل أخذ ساعة رضاعة يوميًا حتى يبلغ الطفل سنتين."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "إجازة الأمومة والأبوة"
+   },
+   {
+    "sentences": [
+     "إجازة الزواج والوفاة",
+     "يحصل الموظف على خمسة أيام إجازة مدفوعة عند زواجه.",
+     "ويحصل على خمسة أيام عند وفاة الزوج أو أحد الوالدين أو الأبناء، وعلى ثلاثة أيام عند وفاة أحد الإخوة."
+    ],
+    "pages": [
+     3,
+     3,
+     3
+    ],
+    "heading": "إجازة الزواج والوفاة"
+   },
+   {
+    "sentences": [
+     "إجازة الحج",
+     "يحق للموظف المسلم إجازة حج مدفوعة مدتها 12 يومًا مرة واحدة خلال خدمته.",
+     "يشترط أن يكون قد أمضى سنتين متصلتين في الشركة وألا يكون قد أدى الحج من قبل."
+    ],
+    "pages": [
+     3,
+     3,
+     3
+    ],
+    "heading": "إجازة الحج"
+   },
+   {
+    "sentences": [
+     "الإجازة بدون راتب",
+     "يمكن طلب إجازة بدون راتب حتى 20 يومًا في السنة بموافقة المدير المباشر ومدير الموارد البشرية.",
+     "لا تُحسب هذه المدة ضمن مدة الخدمة إذا زادت على 20 يومًا."
+    ],
+    "pages": [
+     3,
+     3,
+     3
+    ],
+    "heading": "الإجازة بدون راتب"
+   }
+  ]
+ },
+ "سياسة الصيانة.docx": {
+  "pages": null,
+  "passages": [
+   {
+    "sentences": [
+     "سياسة الصيانة",
+     "توضح هذه السياسة صيانة المعدات في شركة صقر نجد لتأجير المعدات، وهي شركة خيالية.",
+     "الصيانة الدورية",
+     "تُجرى الصيانة الأساسية لكل معدة ديزل بعد كل 250 ساعة تشغيل.",
+     "وتُجرى الصيانة الشاملة بعد كل 1,000 ساعة أو مرة في السنة، أيهما أقرب.",
+     "تُصان المعدات الكهربائية كل ثلاثة أشهر."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "سياسة الصيانة"
+   },
+   {
+    "sentences": [
+     "مسؤولية العميل",
+     "يفحص العميل الزيت والماء يوميًا وينظف فلتر الهواء كل أسبوع.",
+     "إذا أهمل العميل الفحص اليومي وتعطل المحرك، فإنه يتحمل تكلفة الإصلاح."
+    ],
+    "pages": [
+     null,
+     null,
+     null
+    ],
+    "heading": "مسؤولية العميل"
+   },
+   {
+    "sentences": [
+     "قطع الغيار",
+     "تُستخدم قطع الغيار الأصلية فقط.",
+     "يحتفظ مستودع الرياض بمخزون من القطع الأساسية يكفي 45 يومًا.",
+     "تصل القطع المستوردة خلال ثلاثة أسابيع في العادة."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "قطع الغيار"
+   },
+   {
+    "sentences": [
+     "سجل الصيانة",
+     "تُحفظ سجلات الصيانة لمدة خمس سنوات.",
+     "يمكن للعميل طلب نسخة من سجل المعدة التي استأجرها، وتُرسل إليه خلال يوم عمل واحد.",
+     "إخراج المعدات من الخدمة",
+     "تُباع الرافعات الشوكية بعد ثماني سنوات أو 12,000 ساعة تشغيل.",
+     "وتُباع المولدات بعد عشر سنوات.",
+     "يحصل العملاء الدائمون على أولوية الشراء."
+    ],
+    "pages": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "heading": "سجل الصيانة"
+   }
+  ]
+ },
+ "قائمة الأسعار.pdf": {
+  "pages": 2,
+  "passages": [
+   {
+    "sentences": [
+     "قائمة أسعار التأجير 2027",
+     "الأسعار بالريال السعودي ولا تشمل ضريبة القيمة المضافة.",
+     "شركة صقر نجد شركة خيالية.",
+     "أسعار المعدات",
+     "المعدة الرمز السعر اليومي السعر الشهري رافعة شوكية ديزل FL-250 450 ريال 7,900 ريال",
+     "رافعة شوكية كهربائية FL-180E 380 ريال 6,600 ريال",
+     "مولد كهرباء كبير GN-80 620 ريال 10,800 ريال",
+     "مولد كهرباء صغير GN-20 240 ريال 4,100 ريال",
+     "حفارة EX-210 1,350 ريال 24,500 ريال",
+     "رافعة مقصية SL-12 330 ريال 5,700 ريال",
+     "برج إضاءة LT-9 190 ريال 3,200 ريال"
+    ],
+    "pages": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "heading": "قائمة أسعار التأجير 2027"
+   },
+   {
+    "sentences": [
+     "الخصومات",
+     "يحصل العميل على خصم 10% إذا استأجر ثلاث معدات أو أكثر في العقد نفسه.",
+     "ويحصل على خصم 15% عند التأجير لمدة ستة أشهر أو أكثر.",
+     "لا يمكن الجمع بين الخصمين، ويُطبَّق الخصم الأعلى."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "الخصومات"
+   },
+   {
+    "sentences": [
+     "الرسوم الإضافية",
+     "رسوم التوصيل داخل الرياض 300 ريال لكل اتجاه.",
+     "يضاف 4 ريالات لكل كيلومتر خارج حدود المدينة.",
+     "أجرة المشغّل 550 ريالًا في اليوم لمدة ثماني ساعات."
+    ],
+    "pages": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "heading": "الرسوم الإضافية"
+   },
+   {
+    "sentences": [
+     "الأسعار الأسبوعية",
+     "السعر الأسبوعي يساوي سعر خمسة أيام.",
+     "لا يوجد سعر أسبوعي للرافعة المتنقلة CR-40، ويُطلب سعرها من قسم المبيعات."
+    ],
+    "pages": [
+     2,
+     2,
+     2
+    ],
+    "heading": "الأسعار الأسبوعية"
+   }
+  ]
+ },
+ "_texts": [
+  {
+   "text": "أُحِبُّ القهوةَ ـــ جدًّا ٣٫٥٪",
+   "search": "احب القهوة  جدا 3.5٪",
+   "language": "ar"
+  },
+  {
+   "text": "FL-250 costs 1,200.50 SAR",
+   "search": "FL 250 costs 1,200.50 SAR",
+   "language": "en"
+  },
+  {
+   "text": "ﻻ إله ﷲ ﬁne",
+   "search": "لا اله الله fine",
+   "language": "ar"
+  },
+  {
+   "text": "إجازة السنوية",
+   "search": "اجازة السنوية",
+   "language": "ar"
+  },
+  {
+   "text": "",
+   "search": "",
+   "language": "other"
+  },
+  {
+   "text": "123",
+   "search": "123",
+   "language": "other"
+  },
+  {
+   "text": "Hello مرحبا",
+   "search": "Hello مرحبا",
+   "language": "en"
+  }
+ ]
+}

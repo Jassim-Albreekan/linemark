@@ -1,0 +1,640 @@
+[
+ {
+  "id": "ar-03",
+  "split": "test",
+  "type": "ar",
+  "question": "غبت بسبب المرض ثلاثة أيام، ما الورقة المطلوبة ومتى أسلمها؟",
+  "document": "سياسة الإجازات.pdf",
+  "page": 2,
+  "evidence": "يجب تقديم تقرير طبي خلال ثلاثة أيام",
+  "answer": "تقرير طبي خلال ثلاثة أيام",
+  "answer_given": "إذا زادت الإجازة المرضية على يومين، يجب تقديم تقرير طبي خلال ثلاثة أيام [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "b4b340ab-8f8f-4f67-ad94-6bd7d2a0df4d",
+    "documentId": "fe6d54d0-1dec-4f53-9631-ffc7cf2a28d1",
+    "documentName": "سياسة الإجازات.pdf",
+    "page": 2,
+    "heading": "الإجازة المرضية",
+    "quote": "إذا زادت الإجازة المرضية على يومين، يجب تقديم تقرير طبي خلال ثلاثة أيام."
+   }
+  ],
+  "first_word_s": 0.2557742999633774,
+  "total_s": 0.44393259997013956,
+  "tokens": [
+   950,
+   24
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-06",
+  "split": "test",
+  "type": "ar",
+  "question": "بكم استئجار المولد GN-80 في الشهر؟",
+  "document": "قائمة الأسعار.pdf",
+  "page": 1,
+  "evidence": "10,800 ريال",
+  "answer": "10,800 ريال",
+  "answer_given": "إيجار المولد GN-80 شهرياً هو 10,800 ريال [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "b16ce609-6c67-4222-ab16-7b5ecc327d5b",
+    "documentId": "3f611a38-9e44-401c-9517-c6dd79e5acac",
+    "documentName": "قائمة الأسعار.pdf",
+    "page": 1,
+    "heading": "قائمة أسعار التأجير 2027",
+    "quote": "مولد كهرباء كبير GN-80 620 ريال 10,800 ريال"
+   }
+  ],
+  "first_word_s": 0.11102980002760887,
+  "total_s": 0.31401189998723567,
+  "tokens": [
+   1292,
+   26
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-09",
+  "split": "test",
+  "type": "ar",
+  "question": "ما أجرة المشغل اليومية؟",
+  "document": "قائمة الأسعار.pdf",
+  "page": 2,
+  "evidence": "أجرة المشغّل 550",
+  "answer": "550 ريالا لثماني ساعات",
+  "answer_given": "أجرة المشغّل هي 550 ريالًا في اليوم لمدة ثماني ساعات [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "b945abc2-bd00-48cb-8102-238d09d37748",
+    "documentId": "3f611a38-9e44-401c-9517-c6dd79e5acac",
+    "documentName": "قائمة الأسعار.pdf",
+    "page": 2,
+    "heading": "الرسوم الإضافية",
+    "quote": "أجرة المشغّل 550 ريالًا في اليوم لمدة ثماني ساعات."
+   }
+  ],
+  "first_word_s": 0.1438920000800863,
+  "total_s": 0.3330741000827402,
+  "tokens": [
+   908,
+   24
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-12",
+  "split": "test",
+  "type": "ar",
+  "question": "كم سعر دورة تشغيل الرافعة الشوكية المعتمدة؟",
+  "document": "أسئلة العملاء.docx",
+  "page": null,
+  "evidence": "وتكلفتها 900 ريال",
+  "answer": "900 ريال للشخص",
+  "answer_given": "تكلفة دورة مشغّل الرافعة الشوكية المعتمدة هي 900 ريال للشخص [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "b92ed480-ed3f-48ad-9ab3-1a95ab66e3df",
+    "documentId": "9a2ab06a-b264-4f2b-b23e-1c72374be641",
+    "documentName": "أسئلة العملاء.docx",
+    "page": null,
+    "heading": "هل توفرون تدريبًا على المعدات؟",
+    "quote": "أما دورة مشغّل الرافعة الشوكية المعتمدة فمدتها ثلاثة أيام وتكلفتها 900 ريال للشخص."
+   }
+  ],
+  "first_word_s": 0.15490460000000894,
+  "total_s": 0.38366739999037236,
+  "tokens": [
+   1079,
+   29
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-15",
+  "split": "test",
+  "type": "ar",
+  "question": "كم يجب أن يكون ارتفاع الحمولة عن الأرض أثناء السير؟",
+  "document": "سلامة الرافعات الشوكية.pdf",
+  "page": 2,
+  "evidence": "على ارتفاع 15 سنتيمترًا",
+  "answer": "15 سنتيمترا",
+  "answer_given": "يجب حمل الحمولة على ارتفاع 15 سنتيمترًا من الأرض أثناء السير [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "9f227338-0776-4f56-afd4-5cccab3f50de",
+    "documentId": "7426b94a-91ad-49a7-bbf8-ecedbd692f25",
+    "documentName": "سلامة الرافعات الشوكية.pdf",
+    "page": 2,
+    "heading": "أثناء القيادة",
+    "quote": "تُحمل الحمولة على ارتفاع 15 سنتيمترًا من الأرض أثناء السير."
+   }
+  ],
+  "first_word_s": 0.15473790001124144,
+  "total_s": 0.3403798999497667,
+  "tokens": [
+   1132,
+   23
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-17",
+  "split": "test",
+  "type": "ar",
+  "question": "كم سنة تحتفظ الشركة بسجلات الصيانة؟",
+  "document": "سياسة الصيانة.docx",
+  "page": null,
+  "evidence": "تُحفظ سجلات الصيانة لمدة خمس سنوات",
+  "answer": "خمس سنوات",
+  "answer_given": "تُحفظ سجلات الصيانة لمدة خمس سنوات [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "f92d93c5-4d3c-471f-97ac-669468aaa0e1",
+    "documentId": "8cc61617-dd5d-4e4c-a3d7-7cfd762912f5",
+    "documentName": "سياسة الصيانة.docx",
+    "page": null,
+    "heading": "سجل الصيانة",
+    "quote": "تُحفظ سجلات الصيانة لمدة خمس سنوات."
+   }
+  ],
+  "first_word_s": 0.15440210001543164,
+  "total_s": 0.2713631000369787,
+  "tokens": [
+   1077,
+   15
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-20",
+  "split": "test",
+  "type": "ar",
+  "question": "ما قيمة المكافأة إذا رشحت صديقًا للعمل وتم توظيفه؟",
+  "document": "دليل الموظف الجديد.pdf",
+  "page": 2,
+  "evidence": "مكافأة قدرها 1,500 ريال",
+  "answer": "1,500 ريال بعد فترة التجربة",
+  "answer_given": "إذا رشحت شخصاً وتم توظيفه، تحصل على مكافأة قدرها 1,500 ريال بعد أن يكمل فترة التجربة [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "ffa7e50e-a3de-4a9e-a550-51933f834360",
+    "documentId": "611de7b7-67fd-4829-8a29-9304c3c75fdd",
+    "documentName": "دليل الموظف الجديد.pdf",
+    "page": 2,
+    "heading": "مكافأة الترشيح",
+    "quote": "إذا رشحت شخصاً وتم توظيفه، تحصل على مكافأة قدرها 1,500 ريال بعد أن يكمل فترة التجربة."
+   }
+  ],
+  "first_word_s": 0.14635519997682422,
+  "total_s": 0.41776649991516024,
+  "tokens": [
+   966,
+   35
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-02",
+  "split": "test",
+  "type": "en",
+  "question": "What rate is paid for extra hours?",
+  "document": "hr-policy.pdf",
+  "page": 1,
+  "evidence": "paid at 150%",
+  "answer": "150% of the basic hourly wage",
+  "answer_given": "Each extra operating hour costs one tenth of the daily price [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "c76e80d4-0ca3-457e-952a-2318431f8b00",
+    "documentId": "dee6ec69-af4c-40cb-b8ff-35972f6d5e9e",
+    "documentName": "rental-terms.docx",
+    "page": null,
+    "heading": "Rental Terms",
+    "quote": "Each extra operating hour costs one tenth of the daily price."
+   }
+  ],
+  "first_word_s": 0.14893900009337813,
+  "total_s": 0.27615970000624657,
+  "tokens": [
+   997,
+   16
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": false,
+  "quoted_right": false
+ },
+ {
+  "id": "en-06",
+  "split": "test",
+  "type": "en",
+  "question": "How high can the electric forklift lift?",
+  "document": "product-guide.pdf",
+  "page": 1,
+  "evidence": "to a height of 5.5 metres",
+  "answer": "5.5 metres",
+  "answer_given": "The FL-180E electric forklift can lift up to a height of 5.5 metres [1]. The SL-12 scissor lift has a working height of 12 metres [2].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "1416b7b1-995d-4744-a50f-aeb32a6d6aa2",
+    "documentId": "823d80e1-6d7a-4a74-9a03-f7770baa5bd2",
+    "documentName": "product-guide.pdf",
+    "page": 1,
+    "heading": "Electric forklift FL-180E",
+    "quote": "It lifts up to 1,800 kg to a height of 5.5 metres."
+   },
+   {
+    "number": 2,
+    "chunkId": "e1563f53-575d-4531-b0cc-a77ff3c61d4f",
+    "documentId": "823d80e1-6d7a-4a74-9a03-f7770baa5bd2",
+    "documentName": "product-guide.pdf",
+    "page": 3,
+    "heading": "Scissor lift SL-12",
+    "quote": "The SL-12 is an electric scissor lift with a working height of 12 metres."
+   }
+  ],
+  "first_word_s": 0.161275599966757,
+  "total_s": 0.5191003000363708,
+  "tokens": [
+   1157,
+   45
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-09",
+  "split": "test",
+  "type": "en",
+  "question": "Can I rent the crane without an operator?",
+  "document": "product-guide.pdf",
+  "page": 4,
+  "evidence": "only rented with our own operator",
+  "answer": "No, only with our own operator",
+  "answer_given": "The CR-40 crane is only rented with their own operator [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "e1563f53-575d-4531-b0cc-a77ff3c61d4f",
+    "documentId": "823d80e1-6d7a-4a74-9a03-f7770baa5bd2",
+    "documentName": "product-guide.pdf",
+    "page": 4,
+    "heading": "Scissor lift SL-12",
+    "quote": "It is only rented with our own operator."
+   }
+  ],
+  "first_word_s": 0.1531920999987051,
+  "total_s": 0.28436509997118264,
+  "tokens": [
+   943,
+   17
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-12",
+  "split": "test",
+  "type": "en",
+  "question": "My account is locked after wrong passwords. How long does that last?",
+  "document": "support-faq.md",
+  "page": null,
+  "evidence": "the account is locked for one hour",
+  "answer": "One hour",
+  "answer_given": "After five incorrect attempts, the account will be locked for one hour [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "7c5292cc-9e4a-4f55-8336-2a4b3f12937b",
+    "documentId": "315dc160-07d4-41f5-97aa-4fea1d184829",
+    "documentName": "support-faq.md",
+    "page": null,
+    "heading": "How do I reset the portal password?",
+    "quote": "After five wrong attempts the account is locked for one hour."
+   }
+  ],
+  "first_word_s": 0.14509860007092357,
+  "total_s": 0.2809395999647677,
+  "tokens": [
+   1079,
+   17
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-15",
+  "split": "test",
+  "type": "en",
+  "question": "From what height do I need a harness?",
+  "document": "site-safety-rules.pdf",
+  "page": 3,
+  "evidence": "harness is required above 1.8 metres",
+  "answer": "Above 1.8 metres",
+  "answer_given": "A harness is required above 1.8 metres [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "c3fc1a6b-cd66-41fc-9d66-cdc939c1eced",
+    "documentId": "edc2e86c-ebbf-40ae-a6c5-0169dfc30894",
+    "documentName": "site-safety-rules.pdf",
+    "page": 3,
+    "heading": "Working at height",
+    "quote": "A harness is required above 1.8 metres."
+   }
+  ],
+  "first_word_s": 0.14565289998427033,
+  "total_s": 0.25766120001208037,
+  "tokens": [
+   1076,
+   14
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-18",
+  "split": "test",
+  "type": "en",
+  "question": "How much do I pay for accidental damage at most?",
+  "document": "rental-terms.docx",
+  "page": null,
+  "evidence": "at most 5,000 SAR per event",
+  "answer": "5,000 SAR per event",
+  "answer_given": "For accidental damage, the customer pays at most 5,000 SAR per event, provided the accident is reported within 24 hours [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "2e83a462-1588-4e23-872a-ce7645da50f2",
+    "documentId": "dee6ec69-af4c-40cb-b8ff-35972f6d5e9e",
+    "documentName": "rental-terms.docx",
+    "page": null,
+    "heading": "Late return",
+    "quote": "For accidental damage the customer pays at most 5,000 SAR per event, if the accident was reported within 24 hours."
+   }
+  ],
+  "first_word_s": 0.15443999995477498,
+  "total_s": 0.41093749995343387,
+  "tokens": [
+   984,
+   33
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-20",
+  "split": "test",
+  "type": "en",
+  "question": "How long is the location of a rented machine kept?",
+  "document": "it-and-data-policy.txt",
+  "page": null,
+  "evidence": "The location is stored for 90 days",
+  "answer": "90 days",
+  "answer_given": "The location of a rented machine is stored for 90 days [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "98971931-bd32-48db-b096-24272f2314d9",
+    "documentId": "7239b1e1-5089-4bc9-9250-7a18f1452985",
+    "documentName": "it-and-data-policy.txt",
+    "page": null,
+    "heading": "Software",
+    "quote": "The location is stored for 90 days and is used only for theft, maintenance and collection."
+   }
+  ],
+  "first_word_s": 0.14382969995494932,
+  "total_s": 0.28029759996570647,
+  "tokens": [
+   1077,
+   17
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-02",
+  "split": "test",
+  "type": "cross",
+  "question": "ما الحمولة القصوى لمنصة الرافعة المقصية SL-12؟",
+  "document": "product-guide.pdf",
+  "page": 3,
+  "evidence": "The platform carries 320 kg",
+  "answer": "320 كجم",
+  "answer_given": "الحمولة التي تحملها المنصة هي 320 كجم، وهو ما يعادل شخصين مع الأدوات [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "e1563f53-575d-4531-b0cc-a77ff3c61d4f",
+    "documentId": "823d80e1-6d7a-4a74-9a03-f7770baa5bd2",
+    "documentName": "product-guide.pdf",
+    "page": 3,
+    "heading": "Scissor lift SL-12",
+    "quote": "The platform carries 320 kg, which is two people with tools."
+   }
+  ],
+  "first_word_s": 0.17758419993333519,
+  "total_s": 0.4082126999273896,
+  "tokens": [
+   1368,
+   29
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-04",
+  "split": "test",
+  "type": "cross",
+  "question": "كم غرامة التأخر في سداد الفاتورة؟",
+  "document": "rental-terms.docx",
+  "page": null,
+  "evidence": "late payment fee of 2% per month",
+  "answer": "2% في الشهر",
+  "answer_given": "يُضاف رسم تأخير بنسبة 2% شهريًا بعد مرور 30 يومًا على استحقاق الفواتير [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "cdf1b0ed-9483-402d-8ec0-9a40392b0579",
+    "documentId": "dee6ec69-af4c-40cb-b8ff-35972f6d5e9e",
+    "documentName": "rental-terms.docx",
+    "page": null,
+    "heading": "Cancellation",
+    "quote": "After that, a late payment fee of 2% per month is added."
+   }
+  ],
+  "first_word_s": 0.18726599996443838,
+  "total_s": 0.44045710004866123,
+  "tokens": [
+   986,
+   33
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-08",
+  "split": "test",
+  "type": "cross",
+  "question": "How much is the deposit for a new customer?",
+  "document": "أسئلة العملاء.docx",
+  "page": null,
+  "evidence": "تأمينًا يساوي أجرة سبعة أيام",
+  "answer": "Seven days of rent",
+  "answer_given": "The new customer pays a deposit equal to seven days' rent [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "d7469185-9cd1-4c61-933c-95474f6f143f",
+    "documentId": "9a2ab06a-b264-4f2b-b23e-1c72374be641",
+    "documentName": "أسئلة العملاء.docx",
+    "page": null,
+    "heading": "هل يوجد تأمين مسترد؟",
+    "quote": "نعم، يدفع العميل الجديد تأمينًا يساوي أجرة سبعة أيام."
+   }
+  ],
+  "first_word_s": 0.14511300006415695,
+  "total_s": 0.2699051999952644,
+  "tokens": [
+   916,
+   16
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "none-02",
+  "split": "test",
+  "type": "none",
+  "question": "كم سعر استئجار شاحنة خلط الخرسانة؟",
+  "answer_given": "الوثائق لا تغطي هذا السؤال.",
+  "citations": [],
+  "first_word_s": 0.15746220003347844,
+  "total_s": 0.23355759994592518,
+  "tokens": [
+   1094,
+   10
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ },
+ {
+  "id": "none-04",
+  "split": "test",
+  "type": "none",
+  "question": "كم مدة إجازة الاختبارات للموظف الذي يدرس في الجامعة؟",
+  "answer_given": "المستندات لا تغطي هذه المعلومة.",
+  "citations": [],
+  "first_word_s": 0.17253840004559606,
+  "total_s": 0.27549290005117655,
+  "tokens": [
+   1019,
+   12
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ },
+ {
+  "id": "none-09",
+  "split": "test",
+  "type": "none",
+  "question": "What is the maximum weight of the EX-210 bucket teeth?",
+  "answer_given": "The documents do not cover the maximum weight of the EX-210 bucket teeth.",
+  "citations": [],
+  "first_word_s": 0.17951889999676496,
+  "total_s": 0.32896090007852763,
+  "tokens": [
+   1367,
+   19
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ }
+]

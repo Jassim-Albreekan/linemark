@@ -43,3 +43,45 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# secrets
+.env*
+!.env.example
+secrets.dart
+client_secret*.json
+*service-account*.json
+*.jks
+*.keystore
+/android/private.properties
+GoogleService-Info.plist
+!/ios/Demo/GoogleService-Info.plist
+# your own Firebase project. Debug builds use android/app/src/debug/google-services.json instead
+/android/app/google-services.json
+
+# made again by every build
+.gradle/
+.cxx/
+.flutter-plugins*
+local.properties
+
+firestore-debug.log
+
+# local data of the cloud part
+backend/uploads/
+.firebase-data/
+.run/
+ai_ledger.jsonl
+eval/.cache/
+
+# Python and Node
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+
+# the cloud function
+functions/venv/
+functions/.secret.local
+functions/.env.local
+

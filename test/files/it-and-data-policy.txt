@@ -1,0 +1,21 @@
+# IT and Data Policy
+
+Najd Falcon Equipment Rental is a fictional company made for this demo.
+
+## Passwords
+Passwords have at least 14 characters and are changed only when there is a reason to believe that somebody else knows them. Two-step sign-in is required for email, finance and the customer portal.
+
+## Lost devices
+Report a lost laptop or phone to the IT desk within one hour, at extension 200. IT deletes the data on the device remotely.
+
+## Customer data
+Customer contracts are stored for ten years after the end of the rental. Copies of identity cards are deleted after 12 months. Customer data must not be sent to private email addresses or typed into public AI tools.
+
+## Software
+Only the IT desk installs software. New software needs a security check, which takes up to five working days.
+
+## Backups
+Backups run every night at 2:00 and are kept for 35 days. A restore test is done every three months.
+
+## Machine trackers
+Every rented machine has a GPS tracker. The location is stored for 90 days and is used only for theft, maintenance and collection. Trackers are not used to check how customers work.

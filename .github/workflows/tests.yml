@@ -1,0 +1,83 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  FLUTTER: 3.47.7
+
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: "${{ env.FLUTTER }}", cache: true }
+      - run: flutter pub get
+      - run: dart analyze lib test integration_test
+      - run: flutter test --no-pub
+
+  cloud:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 25 }
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: npm install -g firebase-tools
+      - run: |
+          uv venv --python 3.13 functions/venv
+          uv pip install --python functions/venv -r functions/requirements.txt pytest
+          uv sync --project backend
+      - run: |
+          firebase emulators:exec --project demo-aia --only auth,firestore \
+            "(cd functions && venv/bin/python -m pytest tests -q) && (cd backend && uv run pytest tests/test_firestore_rules.py -q)"
+
+  iphone:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: "${{ env.FLUTTER }}", cache: true }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 25 }
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Build
+        run: |
+          flutter pub get
+          flutter build ios --debug --simulator --target integration_test/app_test.dart
+      - name: Start an iPhone
+        run: |
+          id=$(xcrun simctl list devices available --json | python3 -c "
+          import json, sys
+          found = [d for name, ds in json.load(sys.stdin)['devices'].items() if 'iOS' in name for d in ds if d['name'].startswith('iPhone')]
+          print(found[-1]['udid'])")
+          xcrun simctl boot "$id" && xcrun simctl bootstatus "$id" -b
+          echo "IPHONE=$id" >> "$GITHUB_ENV"
+          xcrun simctl list devices booted
+      - name: The reader and the scanner
+        run: |
+          xcodebuild test -workspace ios/Runner.xcworkspace -scheme Runner -destination "id=$IPHONE" \
+            -only-testing:RunnerTests CODE_SIGNING_ALLOWED=NO > tests.log 2>&1 || { tail -80 tests.log; exit 1; }
+          grep -E "^Test case|Executed" tests.log
+      - name: The real app against a local Firebase
+        timeout-minutes: 15
+        run: |
+          npm install -g firebase-tools
+          uv venv --python 3.13 functions/venv
+          uv pip install --python functions/venv -r functions/requirements.txt
+          xcrun simctl bootstatus "$IPHONE" -b
+          cat > run.sh <<'SH'
+          functions/venv/bin/python integration_test/local_ai.py > ai.log 2>&1 &
+          flutter test integration_test/app_test.dart -d "$IPHONE" --no-pub || { tail -30 ai.log; exit 1; }
+          SH
+          firebase emulators:exec --project demo-aia --only auth,firestore "bash run.sh"

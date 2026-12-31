@@ -1,0 +1,463 @@
+{
+  "@@locale": "en",
+  "newChat": "New chat",
+  "chats": "Chats",
+  "noChats": "No chats yet",
+  "chatOptions": "Chat options",
+  "rename": "Rename",
+  "renameChat": "Rename chat",
+  "title": "Title",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "deleteChat": "Delete this chat?",
+  "deleteChatText": "Its messages will be deleted permanently. Your documents stay.",
+  "signOut": "Sign out",
+  "accountOptions": "Account options",
+  "privacy": "Privacy",
+  "deleteAccount": "Delete my account",
+  "deleteAccountAsk": "Delete your account?",
+  "deleteAccountText": "Your account, your chats and your documents will be deleted permanently, here and in the cloud.",
+  "deletingAccount": "Deleting your account...",
+  "documents": "Documents",
+  "now": "now",
+  "yesterday": "yesterday",
+  "chatsNotLoaded": "Your chats could not be loaded.",
+  "chatNotLoaded": "This chat could not be loaded.",
+  "documentsNotLoaded": "Your documents could not be loaded.",
+  "notSaved": "The last change could not be saved.",
+  "pageNotOpened": "This page could not be opened.",
+  "tryAgain": "Try again",
+  "didNotWork": "That did not work. Try again.",
+  "wentWrong": "Something went wrong. Try again.",
+  "noAnswerYet": "No answer yet.",
+  "answerFailed": "This answer failed. Try again.",
+  "stopped": "Stopped",
+  "writing": "Writing the answer",
+  "copy": "Copy",
+  "copied": "Copied",
+  "readAloud": "Read aloud",
+  "stopReading": "Stop reading",
+  "webPage": "Web page",
+  "askAnything": "Ask anything",
+  "listening": "Listening...",
+  "speak": "Speak",
+  "stopListening": "Stop listening",
+  "send": "Send",
+  "stopAnswer": "Stop the answer",
+  "noMicrophone": "The microphone is not available. Check the permission in Settings.",
+  "whatToFind": "What do you want to find?",
+  "emptyNoDocuments": "Add a PDF, Word or text file, in Arabic or English. Then ask about it.",
+  "emptyWithDocuments": "When an answer comes from a document, you see the exact line.",
+  "addDocument": "Add a document",
+  "chooseDocuments": "Choose documents",
+  "allDocuments": "All documents",
+  "moreChoices": "More",
+  "documentsForChat": "Documents for this chat",
+  "uploadDocument": "Upload a document",
+  "fileKinds": "PDF, Word or text",
+  "useDocuments": "Use these documents",
+  "noDocuments": "No documents yet.",
+  "noDocumentsHint": "Add a PDF, Word or text file, in Arabic or English, and ask about it.",
+  "reading": "Reading...",
+  "deleteDocument": "Delete this document?",
+  "ready": "Ready",
+  "fileNotRead": "This file could not be read.",
+  "waiting": "Waiting...",
+  "documentDeletedQuote": "This document was deleted. Only the quoted part is still available.",
+  "passageNotLoaded": "The full passage could not be loaded.",
+  "aiFreeReason": "The free AI works on this phone, also without internet.",
+  "aiSearchReason": "To search your documents, this phone needs a small AI.",
+  "aiReadReason": "To read documents, this phone needs a small AI.",
+  "aiReady": "The AI is ready",
+  "download": "Download",
+  "checkingDownload": "Checking the download...",
+  "keepOpen": "Keep the app open. If it stops, it goes on from the same place.",
+  "aiModel": "AI model",
+  "chooseModel": "Choose the AI model",
+  "chosen": "Chosen",
+  "free": "Free",
+  "paid": "Paid",
+  "checkEmail": "Check your email",
+  "yourEmail": "your email",
+  "otherAccount": "Use another account",
+  "sendEmailAgain": "Send the email again",
+  "emailNotSent": "The email could not be sent. Try again later.",
+  "wrongPassword": "Incorrect email or password",
+  "noUser": "User is not found",
+  "emailTaken": "This email already has an account",
+  "badEmail": "Please make sure your email is correct",
+  "weakPassword": "Please choose a stronger password",
+  "tooManyRequests": "Too many requests, try again after 1 minute",
+  "checkInternet": "Make sure you are connected to the internet",
+  "otherSignIn": "This email already has an account. Sign in another way.",
+  "createYourAccount": "Create your account",
+  "promise": "Ask your documents, see the exact line",
+  "email": "Email",
+  "writeEmail": "Please write a correct email",
+  "password": "Password",
+  "enterPassword": "Please enter a password",
+  "shortPassword": "Password must be at least 6 characters",
+  "passwordAgain": "Password again",
+  "confirmPassword": "Please confirm your password",
+  "passwordsDiffer": "Passwords do not match",
+  "createAccount": "Create account",
+  "logIn": "Log in",
+  "haveAccount": "I already have an account",
+  "amNew": "I am new here, create an account",
+  "hidePassword": "Hide the password",
+  "showPassword": "Show the password",
+  "offline": "No connection. Check your internet and try again.",
+  "fileTooLarge": "This file is larger than 20 MB.",
+  "needsSearchAi": "Download the AI for documents first.",
+  "needsFreeAi": "Download the free AI for this phone first.",
+  "needsPhoneAi": "Download the AI for this phone first.",
+  "alreadyAdded": "This file is already in your documents.",
+  "notProcessed": "This file could not be processed. Try again.",
+  "documentDeleted": "This document was deleted.",
+  "onlyPictures": "Some pages of this file are only pictures of text. Read them now?",
+  "hasPassword": "This file has a password. Remove it and try again.",
+  "tooMuchText": "This file has too much text. Split it into smaller files.",
+  "noText": "This file has no text.",
+  "wrongType": "Only PDF, Word (.docx) and text files work.",
+  "damaged": "This file is damaged and could not be read.",
+  "onlineNotSetUp": "The online AI is not set up yet. Use the AI on your phone.",
+  "serverProblem": "The server had a problem. Try again.",
+  "downloadStopped": "The download stopped. Check your internet and free storage, then try again.",
+  "appClosed": "The app was closed.",
+  "aiNotStarted": "The AI could not start. Close other apps and try again.",
+  "phoneAiProblem": "The AI on this phone had a problem. Try again.",
+  "noAnswerGiven": "The AI gave no answer. Try again.",
+  "tooLittleMemory": "This phone has too little memory for it.",
+  "gemmaNote": "Runs on this phone, also without internet.",
+  "openRouterNote": "Runs in the cloud, on changing free models with a daily limit. Your questions to it and matching document text are sent to OpenRouter.",
+  "openAiNote": "Runs in the cloud and can search the internet. Your questions to it and matching document text are sent to OpenAI.",
+  "checking": "Checking...",
+  "notOnPhone": "Not on this phone",
+  "always": "Always available",
+  "notSetUp": "Not set up yet",
+  "notReachable": "Not reachable right now",
+  "rechargeNeeded": "Recharge needed: no credit left",
+  "limitToday": "Limit reached for today",
+  "available": "Available",
+  "badRequest": "The app sent something wrong. Update the app and try again.",
+  "signInExpired": "Your sign-in has expired. Sign in again.",
+  "verifyFirst": "Verify your email address first.",
+  "notFound": "Not found.",
+  "freeLimitTomorrow": "The free online AI has reached its limit for today. Use the AI on your phone, or try again tomorrow.",
+  "aiRefused": "OpenAI declined to answer this question.",
+  "answerTooLong": "The answer was too long. Ask a narrower question.",
+  "openAiBusy": "OpenAI is busy. Try again in a minute.",
+  "freeNoAnswer": "The free online AI gave no answer. Try again, or use the AI on your phone.",
+  "freeBusy": "The free online AIs are busy. Try again, or use the AI on your phone.",
+  "noCredit": "The paid AI account has no credit left. Use a free model.",
+  "openAiKey": "The OpenAI key does not work. Choose a free model.",
+  "openAiNotSetUp": "The OpenAI model is not set up yet. Choose a free model.",
+  "freeNotWorking": "The free online AI does not work. Use the AI on your phone.",
+  "freeNotSetUp": "The free online AI is not set up yet. Use the AI on your phone.",
+  "openAiUnavailable": "OpenAI is not available right now. Try again.",
+  "paidLimitToday": "The daily limit for the paid model is reached. Try again tomorrow, or use a free model.",
+  "tooManyCalls": "Too many requests in an hour. Try again later, or use the AI on your phone.",
+  "hourlyLimit": "You reached the limit of {n} questions in an hour. Try again later, or use the AI on your phone.",
+  "@hourlyLimit": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "freeLimitToday": "You reached the limit of {n} free online questions for today. Use the AI on your phone, or try again tomorrow.",
+  "@freeLimitToday": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "budgetReached": "The spending limit for OpenAI is reached. Use a free model.",
+  "minutesAgo": "{n} min ago",
+  "@minutesAgo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{n} h ago",
+  "@hoursAgo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "daysAgo": "{n} days ago",
+  "@daysAgo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "readyPages": "Ready, {n, plural, one{1 page} other{{n} pages}}",
+  "@readyPages": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "preparing": "Preparing the document: {percent}%",
+  "@preparing": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteDocumentText": "\"{name}\" will be deleted permanently. Old answers stay in your chats.",
+  "@deleteDocumentText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteNamed": "Delete {name}",
+  "@deleteNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatUses": "{n, plural, =0{This chat uses all documents} one{This chat uses 1 document} other{This chat uses {n} documents}}",
+  "@chatUses": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "page": "Page {n}",
+  "@page": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "pageShort": "p. {n}",
+  "@pageShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "oneDownload": "One download of {size}. Use Wi-Fi.",
+  "@oneDownload": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "downloading": "Downloading the AI: {percent}%",
+  "@downloading": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "sentLink": "We sent a link to {email}. Open it, and the app goes on by itself.",
+  "@sentLink": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "sendAgainIn": "Send again in {n} s",
+  "@sendAgainIn": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "continueWith": "Continue with {name}",
+  "@continueWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tooManyDocuments": "You have {n} documents. Delete one first.",
+  "@tooManyDocuments": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tooManyPages": "This file has more than {n} pages.",
+  "@tooManyPages": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "needsDownloadOf": "Needs one download of {size}",
+  "@needsDownloadOf": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "notEnoughStorage": "Not enough free storage. The AI needs {gb} GB more.",
+  "@notEnoughStorage": {
+    "placeholders": {
+      "gb": {
+        "type": "String"
+      }
+    }
+  },
+  "workingLeft": "Working: about ${usd} left",
+  "@workingLeft": {
+    "placeholders": {
+      "usd": {
+        "type": "String"
+      }
+    }
+  },
+  "freeQuestions": "Available: {n, plural, one{1 free question} other{{n} free questions}} left today",
+  "@freeQuestions": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "language": "Language",
+  "otherFile": "This is a different file. Choose the same one.",
+  "pageView": "Page",
+  "textView": "Text",
+  "backToLine": "Back to the line",
+  "lineNotFound": "The line could not be found on this page. See Text.",
+  "pagesNotHere": "The pages of this file are not on this phone.",
+  "scanNotHere": "The photos of this scan are only on the phone that made it.",
+  "chooseFile": "Choose the file",
+  "readFromPhoto": "Read from a photo. Check the number.",
+  "openWholePage": "Open the whole page",
+  "pageOf": "Page {n} of {count}",
+  "@pageOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tooManyPictures": "More than {n} pages of this file are only pictures of text.",
+  "@tooManyPictures": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "readThem": "Read them",
+  "scanPaper": "Scan paper",
+  "scanPaperHint": "Take photos of the pages",
+  "scannerMissing": "The scanner could not start. Connect to the internet once, so the phone can get it.",
+  "scannerCamera": "The scanner could not start. Allow the camera in the settings.",
+  "readingPage": "Reading page {n} of {count}",
+  "@readingPage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notReadable": "The pages could not be read. Try again.",
+  "noTextFound": "No text was found on the pages.",
+  "checkText": "Check the text",
+  "placesToCheck": "{n, plural, one{1 place to check} other{{n} places to check}}",
+  "@placesToCheck": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "allChecked": "Everything is checked",
+  "startChecking": "Start checking",
+  "addToDocuments": "Add to documents",
+  "comparePhoto": "Compare with the photo",
+  "wordRight": "Right",
+  "later": "Later",
+  "nameOfScan": "Name",
+  "scanOf": "Scan {date}",
+  "@scanOf": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "addUnchecked": "Add without checking?",
+  "addUncheckedText": "{n, plural, one{1 place is not checked.} other{{n} places are not checked.}} Sources that use them will say so.",
+  "@addUncheckedText": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "keepChecking": "Keep checking",
+  "addAnyway": "Add anyway",
+  "stopWithoutSaving": "Stop without saving?",
+  "stopWithoutSavingText": "These pages and your corrections are not saved yet.",
+  "stop": "Stop",
+  "arabicTable": "This page looks like a table. Arabic tables are often read wrong, so compare every number with the photo.",
+  "nextPage": "Next page",
+  "previousPage": "Previous page",
+  "losingUnfinished": "{n, plural, one{1 document is} other{{n} documents are}} not finished and will be lost.",
+  "@losingUnfinished": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "losingScans": "{n, plural, one{The photos of 1 scan are} other{The photos of {n} scans are}} only on this phone and will be deleted. The text stays.",
+  "@losingScans": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "share": "Share",
+  "picture": "Picture",
+  "sources": "Sources",
+  "tooLongForPicture": "This answer is too long for one picture. Choose PDF or text.",
+  "andMoreSources": "{n, plural, one{and 1 more source} other{and {n} more sources}}",
+  "@andMoreSources": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  }
+}

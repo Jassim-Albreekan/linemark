@@ -1,0 +1,105 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+    // Anybody can make an account with a false address. Without a real one it can save nothing but its profile.
+    function isUser(uid) {
+      return isOwner(uid) && request.auth.token.email_verified == true;
+    }
+    function validTitle(title) {
+      return title is string && title.size() >= 1 && title.size() <= 60;
+    }
+    function changes(fields) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(fields);
+    }
+    function validDocumentIds(ids) {
+      return ids is list && ids.size() <= 50;
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      // The app creates the profile once, after the first sign-in.
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['userName', 'userEmail', 'userId'])
+        && request.resource.data.userId == uid
+        && request.resource.data.userName is string && request.resource.data.userName.size() <= 100
+        && request.resource.data.userEmail is string && request.resource.data.userEmail.size() <= 320;
+
+      match /chats/{chatId} {
+        allow read: if isUser(uid);
+        allow create: if isUser(uid)
+          && request.resource.data.keys().hasOnly(
+               ['chatId', 'chatTitle', 'lastmessageTime', 'createdAt', 'titleSource', 'documentIds'])
+          && request.resource.data.keys().hasAll(['chatId', 'chatTitle', 'lastmessageTime', 'titleSource'])
+          && request.resource.data.chatId == chatId
+          && validTitle(request.resource.data.chatTitle)
+          && request.resource.data.titleSource == 'default'
+          && request.resource.data.lastmessageTime == request.time
+          && request.resource.data.get('createdAt', request.time) == request.time
+          && validDocumentIds(request.resource.data.get('documentIds', []));
+        // Exactly one of: rename, a title from the AI, other documents, or a new message. Nothing else can change.
+        allow update: if isUser(uid) && (
+          (changes(['chatTitle', 'titleSource'])
+            && validTitle(request.resource.data.chatTitle)
+            && (request.resource.data.titleSource == 'user'
+              // The AI never replaces a title that the user chose.
+              || (request.resource.data.titleSource == 'auto' && resource.data.get('titleSource', 'default') == 'default')))
+          ||
+          (changes(['documentIds']) && validDocumentIds(request.resource.data.documentIds))
+          ||
+          (changes(['lastmessageTime']) && request.resource.data.lastmessageTime == request.time)
+        );
+        allow delete: if isUser(uid);
+
+        match /messages/{messageId} {
+          allow read, delete: if isUser(uid);
+          // Also for a retry, which saves the same message again.
+          allow create, update: if isUser(uid)
+            && existsAfter(/databases/$(database)/documents/users/$(uid)/chats/$(chatId))
+            && request.resource.data.keys().hasOnly(
+                 ['messageId', 'message', 'isSentByMe', 'sentTime', 'status', 'citations', 'errorCode', 'model'])
+            && request.resource.data.messageId == messageId
+            && request.resource.data.message is string && request.resource.data.message.size() <= 20000
+            && request.resource.data.isSentByMe is bool
+            && request.resource.data.sentTime == request.time
+            && request.resource.data.status in ['complete', 'stopped']
+            && request.resource.data.citations is list && request.resource.data.citations.size() <= 200
+            && request.resource.data.get('model', 'free') in ['free', 'online', 'paid']
+            && request.resource.data.get('errorCode', '') is string
+            && request.resource.data.get('errorCode', '').size() <= 50;
+        }
+      }
+
+      // The text of the user's files, and the numbers that the search needs. They never change.
+      match /documents/{documentId} {
+        allow read, delete: if isUser(uid);
+        allow create: if isUser(uid)
+          && request.resource.data.keys().hasOnly(
+               ['fileName', 'pageCount', 'passageCount', 'parts', 'embedder', 'createdAt'])
+          && request.resource.data.fileName is string
+          && request.resource.data.fileName.size() >= 1 && request.resource.data.fileName.size() <= 200
+          && (request.resource.data.pageCount == null || request.resource.data.pageCount is int)
+          && request.resource.data.passageCount is int
+          && request.resource.data.parts is int
+          && request.resource.data.parts >= 1 && request.resource.data.parts <= 200
+          && request.resource.data.embedder is string && request.resource.data.embedder.size() <= 100
+          && request.resource.data.createdAt == request.time;
+
+        match /parts/{part} {
+          allow read, delete: if isUser(uid);
+          // "0", "1" and so on, as many as the document says.
+          allow create: if isUser(uid)
+            && part.matches('0|[1-9][0-9]{0,2}')
+            && int(part) < getAfter(/databases/$(database)/documents/users/$(uid)/documents/$(documentId)).data.parts
+            && request.resource.data.keys().hasOnly(['passages', 'vectors'])
+            && request.resource.data.passages is string
+            && request.resource.data.vectors is bytes;
+        }
+      }
+    }
+    // Everything else is closed for the app, also "spending", which only the cloud function uses.
+  }
+}

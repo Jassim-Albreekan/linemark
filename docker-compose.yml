@@ -1,0 +1,17 @@
+name: linemark
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18
+    environment:
+      POSTGRES_USER: aia
+      POSTGRES_PASSWORD: aia # local only, the port is not open to the network
+      POSTGRES_DB: aia
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: ["db:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aia"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  db:

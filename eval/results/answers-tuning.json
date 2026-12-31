@@ -1,0 +1,1306 @@
+[
+ {
+  "id": "ar-01",
+  "split": "tune",
+  "type": "ar",
+  "question": "كم يوم إجازة سنوية لموظف أمضى ست سنوات في الشركة؟",
+  "document": "سياسة الإجازات.pdf",
+  "page": 1,
+  "evidence": "تزيد الإجازة إلى 30 يوم عمل",
+  "answer": "30 يوم عمل",
+  "answer_given": "يحصل الموظف على 21 يوم عمل إجازة سنوية مدفوعة الأجر عن كل سنة خدمة [1]، وتزيد الإجازة إلى 30 يوم عمل بعد إكمال خمس سنوات متصلة في الشركة [2].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "cada3886-692d-4e15-83f7-199be24a531f",
+    "documentId": "fe6d54d0-1dec-4f53-9631-ffc7cf2a28d1",
+    "documentName": "سياسة الإجازات.pdf",
+    "page": 1,
+    "heading": "سياسة الإجازات",
+    "quote": "يحصل الموظف على 21 يوم عمل إجازة سنوية مدفوعة الأجر عن كل سنة خدمة."
+   },
+   {
+    "number": 2,
+    "chunkId": "cada3886-692d-4e15-83f7-199be24a531f",
+    "documentId": "fe6d54d0-1dec-4f53-9631-ffc7cf2a28d1",
+    "documentName": "سياسة الإجازات.pdf",
+    "page": 1,
+    "heading": "سياسة الإجازات",
+    "quote": "تزيد الإجازة إلى 30 يوم عمل بعد إكمال خمس سنوات متصلة في الشركة."
+   }
+  ],
+  "first_word_s": 0.1825779000064358,
+  "total_s": 0.6060264999978244,
+  "tokens": [
+   1008,
+   54
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-02",
+  "split": "tune",
+  "type": "ar",
+  "question": "متى تضيع أيام الإجازة التي نقلتها من السنة الماضية؟",
+  "document": "سياسة الإجازات.pdf",
+  "page": 1,
+  "evidence": "تسقط الأيام المرحّلة",
+  "answer": "إذا لم تستخدم قبل نهاية مارس",
+  "answer_given": "تسقط الأيام المرحّلة إذا لم تُستخدم قبل نهاية شهر مارس [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "6b69ba1b-8ed3-4c88-8c7b-49cf3cfe1f1f",
+    "documentId": "fe6d54d0-1dec-4f53-9631-ffc7cf2a28d1",
+    "documentName": "سياسة الإجازات.pdf",
+    "page": 1,
+    "heading": "ترحيل الرصيد",
+    "quote": "تسقط الأيام المرحّلة إذا لم تُستخدم قبل نهاية شهر مارس."
+   }
+  ],
+  "first_word_s": 0.07821389997843653,
+  "total_s": 0.22553280007559806,
+  "tokens": [
+   982,
+   19
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-04",
+  "split": "tune",
+  "type": "ar",
+  "question": "كم مدة إجازة الأب عند ولادة طفله؟",
+  "document": "سياسة الإجازات.pdf",
+  "page": 2,
+  "evidence": "إجازة أبوة مدتها ثلاثة أيام",
+  "answer": "ثلاثة أيام خلال أسبوع من الولادة",
+  "answer_given": "يستحق الموظف إجازة أبوة مدتها ثلاثة أيام خلال أسبوع من الولادة [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "2e42721d-816a-45c3-81c5-00ae190b3709",
+    "documentId": "fe6d54d0-1dec-4f53-9631-ffc7cf2a28d1",
+    "documentName": "سياسة الإجازات.pdf",
+    "page": 2,
+    "heading": "إجازة الأمومة والأبوة",
+    "quote": "ويستحق الموظف إجازة أبوة مدتها ثلاثة أيام خلال أسبوع من الولادة."
+   }
+  ],
+  "first_word_s": 0.1462399000301957,
+  "total_s": 0.3413177999900654,
+  "tokens": [
+   945,
+   25
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-05",
+  "split": "tune",
+  "type": "ar",
+  "question": "ما شروط الحصول على إجازة الحج؟",
+  "document": "سياسة الإجازات.pdf",
+  "page": 3,
+  "evidence": "يشترط أن يكون قد أمضى سنتين",
+  "answer": "سنتان متصلتان ولم يؤد الحج من قبل",
+  "answer_given": "يشترط للحصول على إجازة الحج أن يكون الموظف مسلماً [1]، وأن يكون قد أمضى سنتين متصلتين في الشركة [2]، وألا يكون قد أدى الحج من قبل [2].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "4dba2665-88ad-4272-9b6f-e518bcc60cc7",
+    "documentId": "fe6d54d0-1dec-4f53-9631-ffc7cf2a28d1",
+    "documentName": "سياسة الإجازات.pdf",
+    "page": 3,
+    "heading": "إجازة الحج",
+    "quote": "يحق للموظف المسلم إجازة حج مدفوعة مدتها 12 يومًا مرة واحدة خلال خدمته."
+   },
+   {
+    "number": 2,
+    "chunkId": "4dba2665-88ad-4272-9b6f-e518bcc60cc7",
+    "documentId": "fe6d54d0-1dec-4f53-9631-ffc7cf2a28d1",
+    "documentName": "سياسة الإجازات.pdf",
+    "page": 3,
+    "heading": "إجازة الحج",
+    "quote": "يشترط أن يكون قد أمضى سنتين متصلتين في الشركة وألا يكون قد أدى الحج من قبل."
+   }
+  ],
+  "first_word_s": 0.13907210004981607,
+  "total_s": 0.5636201000306755,
+  "tokens": [
+   941,
+   54
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-07",
+  "split": "tune",
+  "type": "ar",
+  "question": "كم الخصم إذا استأجرت المعدة سبعة أشهر؟",
+  "document": "قائمة الأسعار.pdf",
+  "page": 2,
+  "evidence": "خصم 15%",
+  "answer": "15%",
+  "answer_given": "يحصل العميل على خصم 15% عند التأجير لمدة ستة أشهر أو أكثر [1]. لا يمكن الجمع بين الخصمين، ويُطبَّق الخصم الأعلى [2].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "873f3193-af6c-4a34-904b-004cd95cc3f0",
+    "documentId": "3f611a38-9e44-401c-9517-c6dd79e5acac",
+    "documentName": "قائمة الأسعار.pdf",
+    "page": 2,
+    "heading": "الخصومات",
+    "quote": "ويحصل على خصم 15% عند التأجير لمدة ستة أشهر أو أكثر."
+   },
+   {
+    "number": 2,
+    "chunkId": "873f3193-af6c-4a34-904b-004cd95cc3f0",
+    "documentId": "3f611a38-9e44-401c-9517-c6dd79e5acac",
+    "documentName": "قائمة الأسعار.pdf",
+    "page": 2,
+    "heading": "الخصومات",
+    "quote": "لا يمكن الجمع بين الخصمين، ويُطبَّق الخصم الأعلى."
+   }
+  ],
+  "first_word_s": 0.08429040003102273,
+  "total_s": 0.42864759999793023,
+  "tokens": [
+   1138,
+   45
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-08",
+  "split": "tune",
+  "type": "ar",
+  "question": "كم تكلف توصيلة المعدة إلى موقع داخل مدينة الرياض؟",
+  "document": "قائمة الأسعار.pdf",
+  "page": 2,
+  "evidence": "رسوم التوصيل داخل الرياض 300 ريال",
+  "answer": "300 ريال لكل اتجاه",
+  "answer_given": "رسوم التوصيل داخل الرياض هي 300 ريال لكل اتجاه [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "b945abc2-bd00-48cb-8102-238d09d37748",
+    "documentId": "3f611a38-9e44-401c-9517-c6dd79e5acac",
+    "documentName": "قائمة الأسعار.pdf",
+    "page": 2,
+    "heading": "الرسوم الإضافية",
+    "quote": "رسوم التوصيل داخل الرياض 300 ريال لكل اتجاه."
+   }
+  ],
+  "first_word_s": 0.0844115000218153,
+  "total_s": 0.2375414000125602,
+  "tokens": [
+   1169,
+   20
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-10",
+  "split": "tune",
+  "type": "ar",
+  "question": "ما المستندات اللازمة لتسجيل شركة كعميل جديد؟",
+  "document": "أسئلة العملاء.docx",
+  "page": null,
+  "evidence": "سجل تجاري ساري المفعول",
+  "answer": "سجل تجاري وشهادة ضريبة القيمة المضافة وهوية المفوض",
+  "answer_given": "يحتاج العميل إلى سجل تجاري ساري المفعول وشهادة ضريبة القيمة المضافة وهوية المفوّض بالتوقيع [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "62ef4a51-2bbd-4e00-8d16-b6d86d227892",
+    "documentId": "9a2ab06a-b264-4f2b-b23e-1c72374be641",
+    "documentName": "أسئلة العملاء.docx",
+    "page": null,
+    "heading": "أسئلة العملاء",
+    "quote": "يحتاج العميل إلى سجل تجاري ساري المفعول وشهادة ضريبة القيمة المضافة وهوية المفوّض بالتوقيع."
+   }
+  ],
+  "first_word_s": 0.0840456000296399,
+  "total_s": 0.35866100003477186,
+  "tokens": [
+   1012,
+   35
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-11",
+  "split": "tune",
+  "type": "ar",
+  "question": "هل أستطيع دفع 8,000 ريال نقدًا؟",
+  "document": "أسئلة العملاء.docx",
+  "page": null,
+  "evidence": "لا نقبل الدفع النقدي",
+  "answer": "لا، النقد مقبول حتى 5,000 ريال فقط",
+  "answer_given": "لا يتم قبول الدفع النقدي للمبالغ التي تزيد على 5,000 ريال [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "5c2c13a8-efe9-4cb3-a5f0-c953646ddafd",
+    "documentId": "9a2ab06a-b264-4f2b-b23e-1c72374be641",
+    "documentName": "أسئلة العملاء.docx",
+    "page": null,
+    "heading": "ما طرق الدفع المتاحة؟",
+    "quote": "لا نقبل الدفع النقدي للمبالغ التي تزيد على 5,000 ريال."
+   }
+  ],
+  "first_word_s": 0.1406721998937428,
+  "total_s": 0.3339337999932468,
+  "tokens": [
+   892,
+   25
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-13",
+  "split": "tune",
+  "type": "ar",
+  "question": "ما أقل عمر مسموح به لسائق الرافعة الشوكية؟",
+  "document": "سلامة الرافعات الشوكية.pdf",
+  "page": 1,
+  "evidence": "ألا يقل عمر السائق عن 21 سنة",
+  "answer": "21 سنة",
+  "answer_given": "يجب ألا يقل عمر السائق عن 21 سنة [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "3bf6b192-b82a-44ce-b612-cd341ff4c777",
+    "documentId": "7426b94a-91ad-49a7-bbf8-ecedbd692f25",
+    "documentName": "سلامة الرافعات الشوكية.pdf",
+    "page": 1,
+    "heading": "سلامة الرافعات الشوكية",
+    "quote": "يجب ألا يقل عمر السائق عن 21 سنة وأن يحمل رخصة رافعة شوكية سارية."
+   }
+  ],
+  "first_word_s": 0.08228860003873706,
+  "total_s": 0.2239623999921605,
+  "tokens": [
+   953,
+   18
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-14",
+  "split": "tune",
+  "type": "ar",
+  "question": "اكتشف السائق خللًا في الفرامل، ماذا يفعل؟",
+  "document": "سلامة الرافعات الشوكية.pdf",
+  "page": 1,
+  "evidence": "يضع بطاقة حمراء",
+  "answer": "يضع بطاقة حمراء ولا يشغل الرافعة",
+  "answer_given": "إذا وجد السائق عطلًا في الفرامل، يضع بطاقة حمراء ولا يشغّل الرافعة [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "dbb9e51f-b51e-4c45-8b60-8ac1bdbf4cdc",
+    "documentId": "7426b94a-91ad-49a7-bbf8-ecedbd692f25",
+    "documentName": "سلامة الرافعات الشوكية.pdf",
+    "page": 1,
+    "heading": "الفحص اليومي",
+    "quote": "إذا وجد السائق عطلًا في الفرامل، يضع بطاقة حمراء ولا يشغّل الرافعة."
+   }
+  ],
+  "first_word_s": 0.07983329996932298,
+  "total_s": 0.30004869995173067,
+  "tokens": [
+   949,
+   29
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-16",
+  "split": "tune",
+  "type": "ar",
+  "question": "كل كم ساعة تشغيل تُعمل الصيانة الأساسية لمعدات الديزل؟",
+  "document": "سياسة الصيانة.docx",
+  "page": null,
+  "evidence": "بعد كل 250 ساعة تشغيل",
+  "answer": "كل 250 ساعة",
+  "answer_given": "تُجرى الصيانة الأساسية لكل معدة ديزل بعد كل 250 ساعة تشغيل [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "5808a0f8-fed3-4515-8a62-9bb93a485003",
+    "documentId": "8cc61617-dd5d-4e4c-a3d7-7cfd762912f5",
+    "documentName": "سياسة الصيانة.docx",
+    "page": null,
+    "heading": "سياسة الصيانة",
+    "quote": "تُجرى الصيانة الأساسية لكل معدة ديزل بعد كل 250 ساعة تشغيل."
+   }
+  ],
+  "first_word_s": 0.08257109997794032,
+  "total_s": 0.29121809999924153,
+  "tokens": [
+   1081,
+   26
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-18",
+  "split": "tune",
+  "type": "ar",
+  "question": "من يدفع إصلاح المحرك إذا لم يفحص العميل الزيت يوميًا؟",
+  "document": "سياسة الصيانة.docx",
+  "page": null,
+  "evidence": "فإنه يتحمل تكلفة الإصلاح",
+  "answer": "العميل",
+  "answer_given": "إذا أهمل العميل الفحص اليومي وتعطل المحرك، فإنه يتحمل تكلفة الإصلاح [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "811e7373-ff22-4af6-b0a2-f11585b7cd8b",
+    "documentId": "8cc61617-dd5d-4e4c-a3d7-7cfd762912f5",
+    "documentName": "سياسة الصيانة.docx",
+    "page": null,
+    "heading": "مسؤولية العميل",
+    "quote": "إذا أهمل العميل الفحص اليومي وتعطل المحرك، فإنه يتحمل تكلفة الإصلاح."
+   }
+  ],
+  "first_word_s": 0.13886539998929948,
+  "total_s": 0.3584816000657156,
+  "tokens": [
+   989,
+   28
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "ar-19",
+  "split": "tune",
+  "type": "ar",
+  "question": "كم تغطي الشركة من علاج الأسنان؟",
+  "document": "دليل الموظف الجديد.pdf",
+  "page": 1,
+  "evidence": "80% من تكلفة علاج الأسنان",
+  "answer": "80% حتى 2,000 ريال في السنة",
+  "answer_given": "تتحمل الشركة 80% من تكلفة علاج الأسنان حتى مبلغ 2,000 ريال في السنة [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "128553f7-2f17-490f-897d-1477d6544d77",
+    "documentId": "611de7b7-67fd-4829-8a29-9304c3c75fdd",
+    "documentName": "دليل الموظف الجديد.pdf",
+    "page": 1,
+    "heading": "التأمين الطبي",
+    "quote": "تتحمل الشركة 80% من تكلفة علاج الأسنان حتى 2,000 ريال في السنة."
+   }
+  ],
+  "first_word_s": 0.14220739994198084,
+  "total_s": 0.36901749996468425,
+  "tokens": [
+   943,
+   29
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-01",
+  "split": "tune",
+  "type": "en",
+  "question": "How long is the trial period for someone who just joined?",
+  "document": "hr-policy.pdf",
+  "page": 1,
+  "evidence": "probation period of 90 days",
+  "answer": "90 days",
+  "answer_given": "Every new employee has a probation period of 90 days [1]. This period can be extended once, up to a total of 180 days, if both parties agree in writing [2].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "d7cd8531-ebaa-40db-a648-70946189b935",
+    "documentId": "2f184741-6791-4715-bbed-67e078f4809d",
+    "documentName": "hr-policy.pdf",
+    "page": 1,
+    "heading": "Probation",
+    "quote": "Every new employee has a probation period of 90 days."
+   },
+   {
+    "number": 2,
+    "chunkId": "d7cd8531-ebaa-40db-a648-70946189b935",
+    "documentId": "2f184741-6791-4715-bbed-67e078f4809d",
+    "documentName": "hr-policy.pdf",
+    "page": 1,
+    "heading": "Probation",
+    "quote": "The probation period can be extended once, to a total of 180 days, if both sides agree in writing."
+   }
+  ],
+  "first_word_s": 0.08343260001856834,
+  "total_s": 0.4173551000421867,
+  "tokens": [
+   1079,
+   43
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-03",
+  "split": "tune",
+  "type": "en",
+  "question": "When do I get my pay if the 27th falls on a Saturday?",
+  "document": "hr-policy.pdf",
+  "page": 2,
+  "evidence": "paid on the Thursday before",
+  "answer": "On the Thursday before",
+  "answer_given": "If the 27th is a Friday or Saturday, the salary is paid on the Thursday before [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "545e646a-4a10-4ae6-8b50-f8eb186b3688",
+    "documentId": "2f184741-6791-4715-bbed-67e078f4809d",
+    "documentName": "hr-policy.pdf",
+    "page": 2,
+    "heading": "Salaries",
+    "quote": "If the 27th is a Friday or Saturday, the salary is paid on the Thursday before."
+   }
+  ],
+  "first_word_s": 0.08384890004526824,
+  "total_s": 0.2703997000353411,
+  "tokens": [
+   1025,
+   24
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-04",
+  "split": "tune",
+  "type": "en",
+  "question": "How much money do I get per day for meals on a business trip?",
+  "document": "hr-policy.pdf",
+  "page": 2,
+  "evidence": "receive 350 SAR per day",
+  "answer": "350 SAR",
+  "answer_given": "Employees who travel for work receive 350 SAR per day for meals and small costs inside Saudi Arabia [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "545e646a-4a10-4ae6-8b50-f8eb186b3688",
+    "documentId": "2f184741-6791-4715-bbed-67e078f4809d",
+    "documentName": "hr-policy.pdf",
+    "page": 2,
+    "heading": "Salaries",
+    "quote": "Employees who travel for work receive 350 SAR per day for meals and small costs inside Saudi Arabia."
+   }
+  ],
+  "first_word_s": 0.08077130001038313,
+  "total_s": 0.2765809000702575,
+  "tokens": [
+   1012,
+   25
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-05",
+  "split": "tune",
+  "type": "en",
+  "question": "How much can I spend on courses each year?",
+  "document": "hr-policy.pdf",
+  "page": 3,
+  "evidence": "training budget of 4,000 SAR",
+  "answer": "4,000 SAR",
+  "answer_given": "Each employee has a yearly training budget of 4,000 SAR [1]. The budget does not carry over to the next year [2].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "6f0d154c-26bf-4942-98dc-8fb9170dffc6",
+    "documentId": "2f184741-6791-4715-bbed-67e078f4809d",
+    "documentName": "hr-policy.pdf",
+    "page": 3,
+    "heading": "Remote work",
+    "quote": "Each employee has a yearly training budget of 4,000 SAR."
+   },
+   {
+    "number": 2,
+    "chunkId": "6f0d154c-26bf-4942-98dc-8fb9170dffc6",
+    "documentId": "2f184741-6791-4715-bbed-67e078f4809d",
+    "documentName": "hr-policy.pdf",
+    "page": 3,
+    "heading": "Remote work",
+    "quote": "The budget does not carry over to the next year."
+   }
+  ],
+  "first_word_s": 0.14656840008683503,
+  "total_s": 0.4027756000868976,
+  "tokens": [
+   941,
+   33
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-07",
+  "split": "tune",
+  "type": "en",
+  "question": "How much fuel does the GN-80 burn at full load?",
+  "document": "product-guide.pdf",
+  "page": 2,
+  "evidence": "17 litres of diesel per hour",
+  "answer": "17 litres per hour",
+  "answer_given": "The GN-80 generator uses 17 litres of diesel per hour at full load [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "1416b7b1-995d-4744-a50f-aeb32a6d6aa2",
+    "documentId": "823d80e1-6d7a-4a74-9a03-f7770baa5bd2",
+    "documentName": "product-guide.pdf",
+    "page": 2,
+    "heading": "Electric forklift FL-180E",
+    "quote": "At full load it uses 17 litres of diesel per hour."
+   }
+  ],
+  "first_word_s": 0.08339779998641461,
+  "total_s": 0.25501510000322014,
+  "tokens": [
+   1188,
+   22
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-08",
+  "split": "tune",
+  "type": "en",
+  "question": "How deep can the EX-210 dig?",
+  "document": "product-guide.pdf",
+  "page": 3,
+  "evidence": "maximum digging depth is 6.7 metres",
+  "answer": "6.7 metres",
+  "answer_given": "The maximum digging depth for the EX-210 is 6.7 metres [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "f6bed1d6-a281-4923-9b48-1bf8214ef3af",
+    "documentId": "823d80e1-6d7a-4a74-9a03-f7770baa5bd2",
+    "documentName": "product-guide.pdf",
+    "page": 3,
+    "heading": "Generator GN-20",
+    "quote": "The maximum digging depth is 6.7 metres and the bucket holds 1.0 cubic metre."
+   }
+  ],
+  "first_word_s": 0.0842434000223875,
+  "total_s": 0.24464199994690716,
+  "tokens": [
+   1409,
+   21
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-10",
+  "split": "tune",
+  "type": "en",
+  "question": "How quickly does a technician come if I am in Jeddah?",
+  "document": "support-faq.md",
+  "page": null,
+  "evidence": "within 24 hours in other cities",
+  "answer": "Within 24 hours",
+  "answer_given": "A technician arrives within 24 hours in other cities, which includes Jeddah [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "3736d2d3-3ada-4777-9fc5-b2f13450effd",
+    "documentId": "315dc160-07d4-41f5-97aa-4fea1d184829",
+    "documentName": "support-faq.md",
+    "page": null,
+    "heading": "How fast do you repair a machine?",
+    "quote": "A technician arrives within 4 hours inside Riyadh and within 24 hours in other cities."
+   }
+  ],
+  "first_word_s": 0.08109270001295954,
+  "total_s": 0.22953240002971143,
+  "tokens": [
+   949,
+   19
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-11",
+  "split": "tune",
+  "type": "en",
+  "question": "Do I still pay rent when the machine has broken down?",
+  "document": "support-faq.md",
+  "page": null,
+  "evidence": "Rent stops from the moment",
+  "answer": "No, unless wrong use caused it",
+  "answer_given": "No, rent stops from the moment you report the fault until the machine works again [1]. This does not apply if the damage was caused by wrong use [2].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "3736d2d3-3ada-4777-9fc5-b2f13450effd",
+    "documentId": "315dc160-07d4-41f5-97aa-4fea1d184829",
+    "documentName": "support-faq.md",
+    "page": null,
+    "heading": "How fast do you repair a machine?",
+    "quote": "No. Rent stops from the moment you report the fault until the machine works again."
+   },
+   {
+    "number": 2,
+    "chunkId": "3736d2d3-3ada-4777-9fc5-b2f13450effd",
+    "documentId": "315dc160-07d4-41f5-97aa-4fea1d184829",
+    "documentName": "support-faq.md",
+    "page": null,
+    "heading": "How fast do you repair a machine?",
+    "quote": "This does not apply if the damage was caused by wrong use."
+   }
+  ],
+  "first_word_s": 0.08556169993244112,
+  "total_s": 0.35650449991226196,
+  "tokens": [
+   1053,
+   35
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-13",
+  "split": "tune",
+  "type": "en",
+  "question": "What is the speed limit in the yard?",
+  "document": "site-safety-rules.pdf",
+  "page": 1,
+  "evidence": "speed limit in the yard is 10 km/h",
+  "answer": "10 km/h",
+  "answer_given": "The speed limit in the yard is 10 km/h [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "1b3d03c8-920f-48ca-8d38-801e18606c77",
+    "documentId": "edc2e86c-ebbf-40ae-a6c5-0169dfc30894",
+    "documentName": "site-safety-rules.pdf",
+    "page": 1,
+    "heading": "Traffic",
+    "quote": "The speed limit in the yard is 10 km/h."
+   }
+  ],
+  "first_word_s": 0.08384930004831403,
+  "total_s": 0.2184349000453949,
+  "tokens": [
+   1102,
+   17
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-14",
+  "split": "tune",
+  "type": "en",
+  "question": "How soon do I have to tell the safety officer about an accident?",
+  "document": "site-safety-rules.pdf",
+  "page": 2,
+  "evidence": "within 30 minutes",
+  "answer": "Within 30 minutes",
+  "answer_given": "You must report every accident to the safety officer within 30 minutes, even if nobody is hurt [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "1b3d03c8-920f-48ca-8d38-801e18606c77",
+    "documentId": "edc2e86c-ebbf-40ae-a6c5-0169dfc30894",
+    "documentName": "site-safety-rules.pdf",
+    "page": 2,
+    "heading": "Traffic",
+    "quote": "Report every accident to the safety officer within 30 minutes, also when nobody is hurt."
+   }
+  ],
+  "first_word_s": 0.08263270009774715,
+  "total_s": 0.2655028000008315,
+  "tokens": [
+   1143,
+   24
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-16",
+  "split": "tune",
+  "type": "en",
+  "question": "What does it cost to cancel one day before delivery?",
+  "document": "rental-terms.docx",
+  "page": null,
+  "evidence": "the customer pays one day of rent",
+  "answer": "One day of rent",
+  "answer_given": "A booking can be cancelled free of charge until 72 hours before delivery [1]. After that, the customer pays one day of rent [2].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "cdf1b0ed-9483-402d-8ec0-9a40392b0579",
+    "documentId": "dee6ec69-af4c-40cb-b8ff-35972f6d5e9e",
+    "documentName": "rental-terms.docx",
+    "page": null,
+    "heading": "Cancellation",
+    "quote": "A booking can be cancelled free of charge until 72 hours before delivery."
+   },
+   {
+    "number": 2,
+    "chunkId": "cdf1b0ed-9483-402d-8ec0-9a40392b0579",
+    "documentId": "dee6ec69-af4c-40cb-b8ff-35972f6d5e9e",
+    "documentName": "rental-terms.docx",
+    "page": null,
+    "heading": "Cancellation",
+    "quote": "After that, the customer pays one day of rent."
+   }
+  ],
+  "first_word_s": 0.1380994999781251,
+  "total_s": 0.39215559989679605,
+  "tokens": [
+   966,
+   32
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-17",
+  "split": "tune",
+  "type": "en",
+  "question": "What do I pay if I bring the machine back three days late?",
+  "document": "rental-terms.docx",
+  "page": null,
+  "evidence": "125% of the daily price",
+  "answer": "125% of the daily price per late day",
+  "answer_given": "If a machine is returned late without an extension, the customer pays 125% of the daily price for each late day [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "2e83a462-1588-4e23-872a-ce7645da50f2",
+    "documentId": "dee6ec69-af4c-40cb-b8ff-35972f6d5e9e",
+    "documentName": "rental-terms.docx",
+    "page": null,
+    "heading": "Late return",
+    "quote": "If a machine is returned late without an extension, the customer pays 125% of the daily price for each late day."
+   }
+  ],
+  "first_word_s": 0.08364460000302643,
+  "total_s": 0.3172960999654606,
+  "tokens": [
+   1025,
+   30
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "en-19",
+  "split": "tune",
+  "type": "en",
+  "question": "I returned the forklift with a half-empty tank. What will it cost?",
+  "document": "delivery-and-returns.pdf",
+  "page": 2,
+  "evidence": "3 SAR per litre",
+  "answer": "3 SAR per litre plus 75 SAR",
+  "answer_given": "If the tank is not full, missing fuel is charged at 3 SAR per litre plus a service fee of 75 SAR [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "a521fb86-3cc6-4e25-8ee7-7678f8eea9ee",
+    "documentId": "3623ca98-c098-407b-a247-0337064e43e2",
+    "documentName": "delivery-and-returns.pdf",
+    "page": 2,
+    "heading": "Returning a machine",
+    "quote": "If the tank is not full, missing fuel is charged at 3 SAR per litre plus a service fee of 75 SAR."
+   }
+  ],
+  "first_word_s": 0.15213309996761382,
+  "total_s": 0.3839793000370264,
+  "tokens": [
+   1065,
+   30
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-01",
+  "split": "tune",
+  "type": "cross",
+  "question": "كم يومًا في الأسبوع يمكن لموظف المكتب العمل من المنزل؟",
+  "document": "hr-policy.pdf",
+  "page": 2,
+  "evidence": "up to two days a week",
+  "answer": "يومان في الأسبوع",
+  "answer_given": "يمكن لموظفي المكاتب العمل من المنزل لمدة تصل إلى يومين في الأسبوع بعد فترة الاختبار [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "6f0d154c-26bf-4942-98dc-8fb9170dffc6",
+    "documentId": "2f184741-6791-4715-bbed-67e078f4809d",
+    "documentName": "hr-policy.pdf",
+    "page": 2,
+    "heading": "Remote work",
+    "quote": "Office staff can work from home up to two days a week after the probation period."
+   }
+  ],
+  "first_word_s": 0.15014389995485544,
+  "total_s": 0.3437255999306217,
+  "tokens": [
+   988,
+   25
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-03",
+  "split": "tune",
+  "type": "cross",
+  "question": "في أي ساعات يمنع العمل تحت الشمس في الصيف؟",
+  "document": "site-safety-rules.pdf",
+  "page": 3,
+  "evidence": "no work is allowed in direct sun between 12:00 and 15:00",
+  "answer": "من 12:00 إلى 15:00",
+  "answer_given": "يُمنع العمل في أشعة الشمس المباشرة من 15 يونيو إلى 15 سبتمبر بين الساعة 12:00 والساعة 15:00 [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "e6151a0b-9780-4545-9d2d-8745746a14f5",
+    "documentId": "edc2e86c-ebbf-40ae-a6c5-0169dfc30894",
+    "documentName": "site-safety-rules.pdf",
+    "page": 3,
+    "heading": "Fire",
+    "quote": "From 15 June to 15 September, no work is allowed in direct sun between 12:00 and 15:00."
+   }
+  ],
+  "first_word_s": 0.0841194000095129,
+  "total_s": 0.4152480000630021,
+  "tokens": [
+   1067,
+   42
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-05",
+  "split": "tune",
+  "type": "cross",
+  "question": "كم رسوم تنظيف المعدة المتسخة جدًا؟",
+  "document": "delivery-and-returns.pdf",
+  "page": 2,
+  "evidence": "cleaning fee of 400 SAR",
+  "answer": "400 ريال",
+  "answer_given": "تُفرض رسوم تنظيف قدرها 400 ريال سعودي للمعدات شديدة الاتساخ [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "a521fb86-3cc6-4e25-8ee7-7678f8eea9ee",
+    "documentId": "3623ca98-c098-407b-a247-0337064e43e2",
+    "documentName": "delivery-and-returns.pdf",
+    "page": 2,
+    "heading": "Returning a machine",
+    "quote": "A cleaning fee of 400 SAR is charged for very dirty machines."
+   }
+  ],
+  "first_word_s": 0.1594327000202611,
+  "total_s": 0.38160369999241084,
+  "tokens": [
+   1142,
+   28
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-06",
+  "split": "tune",
+  "type": "cross",
+  "question": "How many weeks of maternity leave are there?",
+  "document": "سياسة الإجازات.pdf",
+  "page": 2,
+  "evidence": "إجازة أمومة مدتها اثنا عشر أسبوعًا",
+  "answer": "Twelve weeks at full pay",
+  "answer_given": "The mother is entitled to twelve weeks of full pay maternity leave [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "2e42721d-816a-45c3-81c5-00ae190b3709",
+    "documentId": "fe6d54d0-1dec-4f53-9631-ffc7cf2a28d1",
+    "documentName": "سياسة الإجازات.pdf",
+    "page": 2,
+    "heading": "إجازة الأمومة والأبوة",
+    "quote": "تستحق الموظفة إجازة أمومة مدتها اثنا عشر أسبوعاً بأجر كامل."
+   }
+  ],
+  "first_word_s": 0.1510318999644369,
+  "total_s": 0.2774251999799162,
+  "tokens": [
+   1033,
+   16
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-07",
+  "split": "tune",
+  "type": "cross",
+  "question": "What is the daily price of the light tower?",
+  "document": "قائمة الأسعار.pdf",
+  "page": 1,
+  "evidence": "190 ريال",
+  "answer": "190 SAR",
+  "answer_given": "The daily price for the light tower LT-9 is 190 SAR [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "b16ce609-6c67-4222-ab16-7b5ecc327d5b",
+    "documentId": "3f611a38-9e44-401c-9517-c6dd79e5acac",
+    "documentName": "قائمة الأسعار.pdf",
+    "page": 1,
+    "heading": "قائمة أسعار التأجير 2027",
+    "quote": "برج إضاءة LT-9 190 ريال 3,200 ريال"
+   }
+  ],
+  "first_word_s": 0.1844095999840647,
+  "total_s": 0.3574044000124559,
+  "tokens": [
+   1008,
+   21
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-09",
+  "split": "tune",
+  "type": "cross",
+  "question": "After how many years are forklifts sold?",
+  "document": "سياسة الصيانة.docx",
+  "page": null,
+  "evidence": "تُباع الرافعات الشوكية بعد ثماني سنوات",
+  "answer": "Eight years or 12,000 hours",
+  "answer_given": "Forklifts are sold after eight years or 12,000 operating hours [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "f92d93c5-4d3c-471f-97ac-669468aaa0e1",
+    "documentId": "8cc61617-dd5d-4e4c-a3d7-7cfd762912f5",
+    "documentName": "سياسة الصيانة.docx",
+    "page": null,
+    "heading": "سجل الصيانة",
+    "quote": "تُباع الرافعات الشوكية بعد ثماني سنوات أو 12,000 ساعة تشغيل."
+   }
+  ],
+  "first_word_s": 0.08136199996806681,
+  "total_s": 0.2421669999603182,
+  "tokens": [
+   1067,
+   21
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "cross-10",
+  "split": "tune",
+  "type": "cross",
+  "question": "How often does the free bus to the yard run?",
+  "document": "دليل الموظف الجديد.pdf",
+  "page": 2,
+  "evidence": "كل 20 دقيقة",
+  "answer": "Every 20 minutes",
+  "answer_given": "The company provides a free bus from the metro station to the yard every 20 minutes between 5:30 AM and 9:00 AM [1].",
+  "citations": [
+   {
+    "number": 1,
+    "chunkId": "e48c5615-5cb7-4289-b299-9c334cbf61dd",
+    "documentId": "611de7b7-67fd-4829-8a29-9304c3c75fdd",
+    "documentName": "دليل الموظف الجديد.pdf",
+    "page": 2,
+    "heading": "المواصلات والسكن",
+    "quote": "توفر الشركة حافلة مجانية من محطة المترو إلى الساحة كل 20 دقيقة بين الساعة 5:30 والساعة 9:00 صباحًا."
+   }
+  ],
+  "first_word_s": 0.1506731000263244,
+  "total_s": 0.4338347000302747,
+  "tokens": [
+   993,
+   36
+  ],
+  "cost_usd": 0.0,
+  "refused": false,
+  "right_language": true,
+  "found": true,
+  "cited_right": true,
+  "quoted_right": true
+ },
+ {
+  "id": "none-01",
+  "split": "tune",
+  "type": "none",
+  "question": "هل توفر الشركة حضانة لأطفال الموظفين؟",
+  "answer_given": "الوثائق لا تغطي هذا الموضوع.",
+  "citations": [],
+  "first_word_s": 0.16178490000311285,
+  "total_s": 0.24177879991475493,
+  "tokens": [
+   1103,
+   10
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ },
+ {
+  "id": "none-03",
+  "split": "tune",
+  "type": "none",
+  "question": "ما اسم المدير التنفيذي للشركة؟",
+  "answer_given": "(refused before the AI)",
+  "citations": [],
+  "first_word_s": null,
+  "total_s": 0.02925559994764626,
+  "tokens": [
+   0,
+   0
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ },
+ {
+  "id": "none-05",
+  "split": "tune",
+  "type": "none",
+  "question": "هل يوجد فرع للشركة في أبها؟",
+  "answer_given": "(refused before the AI)",
+  "citations": [],
+  "first_word_s": null,
+  "total_s": 0.02854859991930425,
+  "tokens": [
+   0,
+   0
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ },
+ {
+  "id": "none-06",
+  "split": "tune",
+  "type": "none",
+  "question": "What is the monthly salary of a forklift driver?",
+  "answer_given": "The documents do not cover the monthly salary of a forklift driver.",
+  "citations": [],
+  "first_word_s": 0.08424719993490726,
+  "total_s": 0.1923149999929592,
+  "tokens": [
+   1137,
+   14
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ },
+ {
+  "id": "none-07",
+  "split": "tune",
+  "type": "none",
+  "question": "Does the company rent out bulldozers?",
+  "answer_given": "The provided documents do not cover whether the company rents out bulldozers.",
+  "citations": [],
+  "first_word_s": 0.08282399992458522,
+  "total_s": 0.19969569996464998,
+  "tokens": [
+   1086,
+   15
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ },
+ {
+  "id": "none-08",
+  "split": "tune",
+  "type": "none",
+  "question": "How many employees does the company have?",
+  "answer_given": "The search results do not cover the number of employees the company has.",
+  "citations": [],
+  "first_word_s": 0.151888299966231,
+  "total_s": 0.26880449999589473,
+  "tokens": [
+   1061,
+   15
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ },
+ {
+  "id": "none-10",
+  "split": "tune",
+  "type": "none",
+  "question": "Can I pay my invoice with Bitcoin?",
+  "answer_given": "The documents do not cover whether you can pay your invoice with Bitcoin.",
+  "citations": [],
+  "first_word_s": 0.1507265999680385,
+  "total_s": 0.27223740005865693,
+  "tokens": [
+   967,
+   15
+  ],
+  "cost_usd": 0.0,
+  "refused": true,
+  "right_language": true
+ }
+]

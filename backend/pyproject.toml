@@ -1,0 +1,43 @@
+[project]
+name = "aia-backend"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "fastapi>=0.170",
+  "uvicorn>=0.58",
+  "python-multipart",
+  "pydantic-settings>=2.16",
+  "asyncpg>=0.32",
+  "firebase-admin>=7.8",
+  "anthropic>=2.25",
+  "openai>=3.76",
+  "pypdfium2>=5.16",
+  "python-docx>=1.2",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio>=1.5", "httpx", "ruff"]
+# Free local models (BGE-M3, reranker). Large, so only installed with: uv sync --group local
+local = ["sentence-transformers>=5", "torch>=2.16"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cuda" }
+
+[[tool.uv.index]]
+name = "pytorch-cuda"
+url = "https://download.pytorch.org/whl/cu134"
+explicit = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 110
