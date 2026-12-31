@@ -38,7 +38,6 @@ The app has no ads and no tracking.
 - One chat or one document: use its delete button.
 - Everything: open the menu, tap the three dots next to "Sign out", then "Delete my account". This deletes your account, your
   chats and your documents. Backups at Google can take longer to disappear.
-  In version 1.0.0 this still waits for an update of the demo server. Until then it shows an error and deletes nothing.
 
 ## Questions
 

@@ -173,7 +173,7 @@ build, chose the name, the design and the models, set the limits for money and d
 - One phone was measured. A phone with 6 GB of memory was not tried.
 - Arabic-Indic digits (٣٠) on paper cannot be read yet. The app marks them for checking.
 - The marks on a scan are a help, not a promise. In one test, a smudged name was read wrong and not marked.
-- "Delete my account" inside the app waits for an update of the demo server. Until then it shows an error and deletes nothing.
+- "Delete my account" was tested with a local Firebase, not yet with an account on the demo server.
 - Two Arabic columns side by side in a PDF can get mixed.
 - The paid OpenAI path was tested with a stand-in, not with a real answer.
 
