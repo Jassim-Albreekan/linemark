@@ -4,9 +4,9 @@
 
 # Linemark
 
-**A RAG app for the phone. Ask your documents, and see the exact line the answer comes from.**
+**A RAG app for the phone. Ask your documents by text or voice, and see the exact line the answer comes from.**
 
-[**Install on Android**](https://github.com/Jassim-Albreekan/linemark/releases/latest) &nbsp;|&nbsp; [How the RAG works](#how-the-rag-works) &nbsp;|&nbsp; [Results](#results) &nbsp;|&nbsp; [Run it yourself](docs/SETUP.md)
+[**Install on Android**](https://github.com/Jassim-Albreekan/linemark/releases/latest) &nbsp;|&nbsp; [All features](#all-features) &nbsp;|&nbsp; [How the RAG works](#how-the-rag-works) &nbsp;|&nbsp; [Results](#results) &nbsp;|&nbsp; [Run it yourself](docs/SETUP.md)
 
 [![tests](https://github.com/Jassim-Albreekan/linemark/actions/workflows/tests.yml/badge.svg)](https://github.com/Jassim-Albreekan/linemark/actions/workflows/tests.yml)
 
@@ -49,10 +49,24 @@ the answer, the app says so.
 </tr>
 </table>
 
-You can also speak a question, have an answer read aloud, stop an answer halfway, and choose which documents a chat may use.
-
 The recordings show the real app in an Android emulator, with the AI running on it. The waiting time is cut shorter; the real times are
 [below](#results). The amounts in the list of AIs are test values.
+
+### All features
+
+| | |
+| --- | --- |
+| **Voice** | **Speech-to-text (STT):** speak your question, and it is sent after a pause.<br>**Text-to-speech (TTS):** hear any answer, and stop it with a tap.<br>**Voice chat:** ask by voice, and the answer is read aloud by itself. It goes through the same search, so it shows its sources too. |
+| **Answers** | Numbered sources, the exact line marked on the real page, and a clear "not covered" when the documents have no answer. Stop an answer halfway, copy it, or share it as a picture, PDF or text. |
+| **Documents** | PDF, Word, text and Markdown, up to 20 MB each. Choose which documents a chat may use. |
+| **Paper scan (OCR)** | Scan pages with the camera. The app marks words to check, and you compare them with the photo. |
+| **AI models** | Gemma 4 on the phone, OpenRouter or OpenAI. Each shows its price and if it works now. OpenAI can also search the internet. |
+| **Offline** | After one download, the search and the free AI work without internet. |
+| **Chats** | Saved, with automatic titles. Rename or delete them. |
+| **Languages** | Interface in Arabic (right-to-left) and English. Ask in many more languages. |
+| **Account** | Sign-up with email confirmation. Delete your account and all its data from inside the app. |
+
+### The three AIs
 
 | AI | Price | Where it runs | Your own key |
 | --- | --- | --- | --- |
@@ -71,6 +85,7 @@ The recordings show the real app in an Android emulator, with the AI running on 
 | Search | EmbeddingGemma 300M, 768 numbers for each passage, one byte each | [`lib/Providers/documents.dart`](lib/Providers/documents.dart) |
 | Answer | Gemma 4 E2B with llama.cpp on the phone, or OpenRouter or OpenAI through one cloud function | [`lib/Providers/assistant.dart`](lib/Providers/assistant.dart), [`functions/`](functions) |
 | Cite | The numbers the model writes become the file, the page and the exact sentence | [`lib/rag/answers.dart`](lib/rag/answers.dart), [`lib/rag/pages.dart`](lib/rag/pages.dart) |
+| Voice | The phone's own speech-to-text before the search, and its text-to-speech after the answer | [`lib/Providers/voice.dart`](lib/Providers/voice.dart) |
 
 Sign-in, chats and the text of documents are in Firebase. The keys for the online models stay in the cloud function, which also counts the money. More in
 [ARCHITECTURE.md](docs/ARCHITECTURE.md).
@@ -181,6 +196,7 @@ build, chose the name, the design and the models, set the limits for money and d
 - Languages other than Arabic and English were tested with 42 questions, and with 5 short texts in French, German, Spanish, Turkish and
   Chinese. No long documents. The fixed sentences of the
   app, such as "Your documents do not cover this", and the voice that reads aloud are only in Arabic and English.
+- Voice uses the speech services of the phone, in Arabic and English. On some phones they need the internet. You tap the microphone for each question.
 - Paper can be read in Arabic and English only.
 - Arabic-Indic digits (٣٠) on paper cannot be read yet. The app marks them for checking.
 - The marks on a scan are a help, not a promise. In one test, a smudged name was read wrong and not marked.
